@@ -1,0 +1,161 @@
+{
+  "seeds": {
+    "final": [42, 101, 202, 303, 404],
+    "tuning": [11, 12, 13]
+  },
+  "environment": {
+    "grid_size": [6, 6],
+    "max_steps": 50,
+    "start": [0, 0],
+    "goal": [5, 5],
+    "gems": [[1, 4], [4, 1]],
+    "walls": [[0, 2], [1, 5], [2, 1], [2, 2], [4, 3]],
+    "hazards": [[1, 2], [2, 4], [3, 1], [4, 4]],
+    "start_mode": "fixed",
+    "transition_probs": {
+      "intended": 1.0,
+      "perp_1": 0.0,
+      "perp_2": 0.0
+    },
+    "rewards": {
+      "step": -0.04,
+      "collision": -0.10,
+      "gem_bonus": 2.00,
+      "goal": 10.00,
+      "hazard": -5.00
+    }
+  },
+  "variants": {
+    "original": {
+      "start_mode": "fixed",
+      "transition_probs": {
+        "intended": 1.00,
+        "perp_1": 0.00,
+        "perp_2": 0.00
+      },
+      "gem_bonus": 2.00
+    },
+    "var_start": {
+      "start_mode": "uniform",
+      "transition_probs": {
+        "intended": 1.00,
+        "perp_1": 0.00,
+        "perp_2": 0.00
+      },
+      "gem_bonus": 2.00
+    },
+    "var_dynamics": {
+      "start_mode": "fixed",
+      "transition_probs": {
+        "intended": 0.70,
+        "perp_1": 0.15,
+        "perp_2": 0.15
+      },
+      "gem_bonus": 2.00
+    },
+    "var_reward": {
+      "start_mode": "fixed",
+      "transition_probs": {
+        "intended": 1.00,
+        "perp_1": 0.00,
+        "perp_2": 0.00
+      },
+      "gem_bonus": 0.10
+    }
+  },
+  "dynamic_programming": {
+    "gamma": 0.99,
+    "planning_horizon": 50,
+    "tie_break_tolerance": 1e-12
+  },
+  "q_learning": {
+    "episodes": 10000,
+    "alpha": 0.15,
+    "gamma": 0.99,
+    "epsilon_start": 1.0,
+    "epsilon_decay": 0.9994,
+    "epsilon_min": 0.05,
+    "exploration_type": "epsilon_greedy_exponential",
+    "eval_tie_break_fallback": "lowest_index",
+    "state_mode": "augmented",
+    "monitor_every_episodes": 100
+  },
+  "reinforce": {
+    "input_dim": 18,
+    "hidden_sizes": [64, 64],
+    "activation": "tanh",
+    "output_dim": 4,
+    "policy_lr": 0.0005,
+    "value_lr": 0.001,
+    "batch_episodes": 10,
+    "entropy_coef": 0.01,
+    "grad_clip_norm": 0.5,
+    "normalize_advantages": true,
+    "use_baseline": true,
+    "use_time_feature": true,
+    "gamma": 0.99,
+    "episodes": 6000,
+    "device": "cpu",
+    "monitor_every_episodes": 100
+  },
+  "tuning": {
+    "success_criterion": "greedy rollout reaches goal on all tuning seeds",
+    "q_learning_escalation": [
+      {"episodes": 10000},
+      {"episodes": 20000}
+    ],
+    "reinforce_escalation": [
+      {"episodes": 6000, "policy_lr": 0.0005},
+      {"episodes": 12000, "policy_lr": 0.0005},
+      {"episodes": 12000, "policy_lr": 0.001},
+      {"episodes": 20000, "policy_lr": 0.001}
+    ],
+    "fallback_tie_break": [
+      "mean_success_desc",
+      "mean_return_desc",
+      "mean_length_asc"
+    ]
+  },
+  "ablations": {
+    "q_alpha": [0.05, 0.15, 0.5],
+    "q_epsilon_decay": [0.999, 0.9994, 0.9998],
+    "q_episodes": [2500, 5000, 10000],
+    "q_state_mode": ["augmented", "spatial"],
+    "pg_use_baseline": [true, false],
+    "pg_entropy_coef": [0.0, 0.01, 0.05],
+    "pg_use_time_feature": [true, false],
+    "dp_gem_bonus": [0.10, 0.5, 1.0, 2.0, 4.0],
+    "dp_step_cost": [-0.04, -0.20]
+  },
+  "evaluation": {
+    "episodes_per_seed_per_condition": 100,
+    "eval_scenario_seeds": {
+      "start_seed_base": 100000,
+      "dynamics_seed_base": 200000
+    },
+    "confidence_level": 0.95,
+    "t_critical_df4": 2.7764,
+    "bootstrap": {
+      "n_resamples": 10000,
+      "method": "paired_hierarchical",
+      "bootstrap_seed": 999999
+    }
+  },
+  "failure_analysis": {
+    "minimum_cases": 2,
+    "supplementary_diagnostics_if_needed": true,
+    "supplementary_results_dir": "results/failure_diagnostics"
+  },
+  "quick_mode": {
+    "seeds": [42, 101],
+    "tuning_seeds": [11, 12],
+    "q_episodes": 40,
+    "pg_episodes": 20,
+    "monitor_every_episodes": 10,
+    "eval_episodes": 10,
+    "bootstrap_resamples": 200,
+    "output_dir": "results_quick",
+    "checkpoints_dir": "results_quick/checkpoints",
+    "figures_dir": "results_quick/figures"
+  }
+}

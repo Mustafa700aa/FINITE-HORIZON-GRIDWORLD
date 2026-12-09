@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.Python
+
+# Virtual environments (anchored at repo root so src/env/ is never ignored)
+/.venv/
+/venv/
+/ENV/
+/env/
+
+# Pytest, coverage, linter, and type-checker caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Quick smoke-test outputs (never included in final deliverables)
+results_quick/
+
+# Editor & IDE metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS & Microsoft Office temporary / lock files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak

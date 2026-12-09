@@ -1,0 +1,120 @@
+{
+  "quick_mode": false,
+  "tuning_seeds": [
+    11,
+    12,
+    13
+  ],
+  "variant": "original",
+  "success_criterion": "greedy rollout reaches goal on all tuning seeds",
+  "q_learning": {
+    "tuning_target_met": true,
+    "selected_params": {
+      "episodes": 10000
+    },
+    "selected_candidate_index": 0,
+    "candidates": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "episodes": 10000
+        },
+        "all_seeds_succeeded": true,
+        "mean_success": 1.0,
+        "mean_return": 11.326666666666666,
+        "mean_length": 16.333333333333332,
+        "seed_results": [
+          {
+            "seed": 11,
+            "episodes": 10000,
+            "actual_steps": 168372,
+            "training_time_sec": 12.34494369999993,
+            "greedy_return": 11.379999999999999,
+            "greedy_discounted_return": 9.932987064768916,
+            "greedy_length": 15,
+            "greedy_success": true
+          },
+          {
+            "seed": 12,
+            "episodes": 10000,
+            "actual_steps": 184410,
+            "training_time_sec": 12.507471799999621,
+            "greedy_return": 11.3,
+            "greedy_discounted_return": 9.65682237934516,
+            "greedy_length": 17,
+            "greedy_success": true
+          },
+          {
+            "seed": 13,
+            "episodes": 10000,
+            "actual_steps": 175080,
+            "training_time_sec": 12.779732500001046,
+            "greedy_return": 11.299999999999999,
+            "greedy_discounted_return": 9.750717832750318,
+            "greedy_length": 17,
+            "greedy_success": true
+          }
+        ]
+      }
+    ]
+  },
+  "reinforce": {
+    "tuning_target_met": true,
+    "selected_params": {
+      "episodes": 6000,
+      "policy_lr": 0.0005
+    },
+    "selected_candidate_index": 0,
+    "candidates": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "episodes": 6000,
+          "policy_lr": 0.0005
+        },
+        "all_seeds_succeeded": true,
+        "mean_success": 1.0,
+        "mean_return": 11.64,
+        "mean_length": 10.0,
+        "seed_results": [
+          {
+            "seed": 11,
+            "episodes": 6000,
+            "policy_lr": 0.0005,
+            "actual_steps": 96618,
+            "gradient_updates": 600,
+            "training_time_sec": 45.92522430000099,
+            "greedy_return": 11.64,
+            "greedy_discounted_return": 10.71043348477097,
+            "greedy_length": 10,
+            "greedy_success": true
+          },
+          {
+            "seed": 12,
+            "episodes": 6000,
+            "policy_lr": 0.0005,
+            "actual_steps": 87586,
+            "gradient_updates": 600,
+            "training_time_sec": 39.9005075999994,
+            "greedy_return": 11.64,
+            "greedy_discounted_return": 10.71043348477097,
+            "greedy_length": 10,
+            "greedy_success": true
+          },
+          {
+            "seed": 13,
+            "episodes": 6000,
+            "policy_lr": 0.0005,
+            "actual_steps": 93758,
+            "gradient_updates": 600,
+            "training_time_sec": 43.30227390000073,
+            "greedy_return": 11.64,
+            "greedy_discounted_return": 10.71043348477097,
+            "greedy_length": 10,
+            "greedy_success": true
+          }
+        ]
+      }
+    ]
+  }
+}

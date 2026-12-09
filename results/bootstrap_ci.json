@@ -1,0 +1,2231 @@
+{
+  "quick_mode": false,
+  "n_seeds": 5,
+  "n_episodes_per_seed_per_condition": 100,
+  "confidence_level": 0.95,
+  "across_seed_summary": {
+    "dp": {
+      "original": {
+        "return": {
+          "n_seeds": 5,
+          "mean": 13.319999999999993,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 13.319999999999993,
+          "ci_high": 13.319999999999993
+        },
+        "success_pct": {
+          "n_seeds": 5,
+          "mean": 100.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 100.0,
+          "ci_high": 100.0
+        },
+        "length": {
+          "n_seeds": 5,
+          "mean": 18.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 18.0,
+          "ci_high": 18.0
+        }
+      },
+      "var_start": {
+        "return": {
+          "n_seeds": 5,
+          "mean": 13.443999999999999,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 13.443999999999999,
+          "ci_high": 13.443999999999999
+        },
+        "success_pct": {
+          "n_seeds": 5,
+          "mean": 100.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 100.0,
+          "ci_high": 100.0
+        },
+        "length": {
+          "n_seeds": 5,
+          "mean": 14.9,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 14.9,
+          "ci_high": 14.9
+        }
+      },
+      "var_dynamics": {
+        "return": {
+          "n_seeds": 5,
+          "mean": -0.4248000000000004,
+          "sd": 0.07242637641080771,
+          "se": 0.03239006020371065,
+          "t_critical": 2.7764,
+          "ci_low": -0.5147277631495827,
+          "ci_high": -0.3348722368504181
+        },
+        "success_pct": {
+          "n_seeds": 5,
+          "mean": 18.2,
+          "sd": 0.4472135954999579,
+          "se": 0.19999999999999998,
+          "t_critical": 2.7764,
+          "ci_low": 17.64472,
+          "ci_high": 18.75528
+        },
+        "length": {
+          "n_seeds": 5,
+          "mean": 17.773999999999997,
+          "sd": 0.2153601634471886,
+          "se": 0.09631199302267583,
+          "t_critical": 2.7764,
+          "ci_low": 17.50659938257184,
+          "ci_high": 18.041400617428156
+        }
+      },
+      "var_reward": {
+        "return": {
+          "n_seeds": 5,
+          "mean": 9.519999999999996,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 9.519999999999996,
+          "ci_high": 9.519999999999996
+        },
+        "success_pct": {
+          "n_seeds": 5,
+          "mean": 100.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 100.0,
+          "ci_high": 100.0
+        },
+        "length": {
+          "n_seeds": 5,
+          "mean": 18.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 18.0,
+          "ci_high": 18.0
+        }
+      }
+    },
+    "q_learning": {
+      "original": {
+        "return": {
+          "n_seeds": 5,
+          "mean": 11.388000000000002,
+          "sd": 0.057619441163552665,
+          "se": 0.025768197453450666,
+          "t_critical": 2.7764,
+          "ci_low": 11.31645717659024,
+          "ci_high": 11.459542823409762
+        },
+        "success_pct": {
+          "n_seeds": 5,
+          "mean": 100.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 100.0,
+          "ci_high": 100.0
+        },
+        "length": {
+          "n_seeds": 5,
+          "mean": 15.4,
+          "sd": 1.51657508881031,
+          "se": 0.6782329983125267,
+          "t_critical": 2.7764,
+          "ci_low": 13.516953903485101,
+          "ci_high": 17.283046096514898
+        }
+      },
+      "var_start": {
+        "return": {
+          "n_seeds": 5,
+          "mean": -0.9385999999999995,
+          "sd": 0.05443436414619,
+          "se": 0.024343787708571624,
+          "t_critical": 2.7764,
+          "ci_low": -1.0061880921940778,
+          "ci_high": -0.8710119078059213
+        },
+        "success_pct": {
+          "n_seeds": 5,
+          "mean": 24.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 24.0,
+          "ci_high": 24.0
+        },
+        "length": {
+          "n_seeds": 5,
+          "mean": 31.654000000000003,
+          "sd": 0.31109484084439487,
+          "se": 0.139125842315509,
+          "t_critical": 2.7764,
+          "ci_low": 31.267731011395224,
+          "ci_high": 32.04026898860478
+        }
+      },
+      "var_dynamics": {
+        "return": {
+          "n_seeds": 5,
+          "mean": 4.22892,
+          "sd": 0.7245052049502475,
+          "se": 0.3240085776642341,
+          "t_critical": 2.7764,
+          "ci_low": 3.32934258497302,
+          "ci_high": 5.128497415026979
+        },
+        "success_pct": {
+          "n_seeds": 5,
+          "mean": 57.0,
+          "sd": 4.301162633521313,
+          "se": 1.9235384061671343,
+          "t_critical": 2.7764,
+          "ci_low": 51.65948796911757,
+          "ci_high": 62.34051203088243
+        },
+        "length": {
+          "n_seeds": 5,
+          "mean": 17.398000000000003,
+          "sd": 1.1814905839658643,
+          "se": 0.5283786521047191,
+          "t_critical": 2.7764,
+          "ci_low": 15.93100951029646,
+          "ci_high": 18.864990489703544
+        }
+      },
+      "var_reward": {
+        "return": {
+          "n_seeds": 5,
+          "mean": 9.488000000000001,
+          "sd": 0.05761944116355106,
+          "se": 0.02576819745344995,
+          "t_critical": 2.7764,
+          "ci_low": 9.416457176590242,
+          "ci_high": 9.55954282340976
+        },
+        "success_pct": {
+          "n_seeds": 5,
+          "mean": 100.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 100.0,
+          "ci_high": 100.0
+        },
+        "length": {
+          "n_seeds": 5,
+          "mean": 15.4,
+          "sd": 1.51657508881031,
+          "se": 0.6782329983125267,
+          "t_critical": 2.7764,
+          "ci_low": 13.516953903485101,
+          "ci_high": 17.283046096514898
+        }
+      }
+    },
+    "reinforce": {
+      "original": {
+        "return": {
+          "n_seeds": 5,
+          "mean": 11.640000000000004,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 11.640000000000004,
+          "ci_high": 11.640000000000004
+        },
+        "success_pct": {
+          "n_seeds": 5,
+          "mean": 100.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 100.0,
+          "ci_high": 100.0
+        },
+        "length": {
+          "n_seeds": 5,
+          "mean": 10.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 10.0,
+          "ci_high": 10.0
+        }
+      },
+      "var_start": {
+        "return": {
+          "n_seeds": 5,
+          "mean": 6.778200000000001,
+          "sd": 1.7548320261495116,
+          "se": 0.7847847399127993,
+          "t_critical": 2.7764,
+          "ci_low": 4.599323648106105,
+          "ci_high": 8.957076351893896
+        },
+        "success_pct": {
+          "n_seeds": 5,
+          "mean": 76.6,
+          "sd": 11.76010204037363,
+          "se": 5.259277516921882,
+          "t_critical": 2.7764,
+          "ci_low": 61.99814190201808,
+          "ci_high": 91.20185809798191
+        },
+        "length": {
+          "n_seeds": 5,
+          "mean": 8.808000000000002,
+          "sd": 1.3568050707452413,
+          "se": 0.6067816740805541,
+          "t_critical": 2.7764,
+          "ci_low": 7.1233313600827515,
+          "ci_high": 10.492668639917252
+        }
+      },
+      "var_dynamics": {
+        "return": {
+          "n_seeds": 5,
+          "mean": 4.06124,
+          "sd": 0.06520374222389383,
+          "se": 0.02915999999999998,
+          "t_critical": 2.7764,
+          "ci_low": 3.980280176,
+          "ci_high": 4.1421998239999995
+        },
+        "success_pct": {
+          "n_seeds": 5,
+          "mean": 56.79999999999999,
+          "sd": 0.4472135954999516,
+          "se": 0.19999999999999715,
+          "t_critical": 2.7764,
+          "ci_low": 56.24472,
+          "ci_high": 57.35527999999998
+        },
+        "length": {
+          "n_seeds": 5,
+          "mean": 12.314,
+          "sd": 0.013416407864999248,
+          "se": 0.006000000000000227,
+          "t_critical": 2.7764,
+          "ci_low": 12.2973416,
+          "ci_high": 12.3306584
+        }
+      },
+      "var_reward": {
+        "return": {
+          "n_seeds": 5,
+          "mean": 9.739999999999998,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 9.739999999999998,
+          "ci_high": 9.739999999999998
+        },
+        "success_pct": {
+          "n_seeds": 5,
+          "mean": 100.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 100.0,
+          "ci_high": 100.0
+        },
+        "length": {
+          "n_seeds": 5,
+          "mean": 10.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 10.0,
+          "ci_high": 10.0
+        }
+      }
+    }
+  },
+  "across_seed_deltas": {
+    "dp": {
+      "var_start": {
+        "delta_return": {
+          "n_seeds": 5,
+          "mean": 0.12400000000000588,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 0.12400000000000588,
+          "ci_high": 0.12400000000000588
+        },
+        "delta_success_pct": {
+          "n_seeds": 5,
+          "mean": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "delta_length": {
+          "n_seeds": 5,
+          "mean": -3.0999999999999996,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": -3.0999999999999996,
+          "ci_high": -3.0999999999999996
+        }
+      },
+      "var_dynamics": {
+        "delta_return": {
+          "n_seeds": 5,
+          "mean": -13.744799999999993,
+          "sd": 0.07242637641080746,
+          "se": 0.03239006020371054,
+          "t_critical": 2.7764,
+          "ci_low": -13.834727763149575,
+          "ci_high": -13.65487223685041
+        },
+        "delta_success_pct": {
+          "n_seeds": 5,
+          "mean": -81.8,
+          "sd": 0.4472135954999579,
+          "se": 0.19999999999999998,
+          "t_critical": 2.7764,
+          "ci_low": -82.35528,
+          "ci_high": -81.24472
+        },
+        "delta_length": {
+          "n_seeds": 5,
+          "mean": -0.2259999999999998,
+          "sd": 0.2153601634471886,
+          "se": 0.09631199302267583,
+          "t_critical": 2.7764,
+          "ci_low": -0.493400617428157,
+          "ci_high": 0.04140061742815737
+        }
+      },
+      "var_reward": {
+        "delta_return": {
+          "n_seeds": 5,
+          "mean": -3.799999999999997,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": -3.799999999999997,
+          "ci_high": -3.799999999999997
+        },
+        "delta_success_pct": {
+          "n_seeds": 5,
+          "mean": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "delta_length": {
+          "n_seeds": 5,
+          "mean": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        }
+      }
+    },
+    "q_learning": {
+      "var_start": {
+        "delta_return": {
+          "n_seeds": 5,
+          "mean": -12.326600000000003,
+          "sd": 0.0803311894596345,
+          "se": 0.035925200069031465,
+          "t_critical": 2.7764,
+          "ci_low": -12.426342725471661,
+          "ci_high": -12.226857274528344
+        },
+        "delta_success_pct": {
+          "n_seeds": 5,
+          "mean": -76.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": -76.0,
+          "ci_high": -76.0
+        },
+        "delta_length": {
+          "n_seeds": 5,
+          "mean": 16.254,
+          "sd": 1.528325881479471,
+          "se": 0.6834881125520768,
+          "t_critical": 2.7764,
+          "ci_low": 14.356363604310415,
+          "ci_high": 18.151636395689586
+        }
+      },
+      "var_dynamics": {
+        "delta_return": {
+          "n_seeds": 5,
+          "mean": -7.159080000000003,
+          "sd": 0.6756080165302965,
+          "se": 0.30214109022110885,
+          "t_critical": 2.7764,
+          "ci_low": -7.99794452288989,
+          "ci_high": -6.320215477110116
+        },
+        "delta_success_pct": {
+          "n_seeds": 5,
+          "mean": -43.0,
+          "sd": 4.301162633521313,
+          "se": 1.9235384061671343,
+          "t_critical": 2.7764,
+          "ci_low": -48.34051203088243,
+          "ci_high": -37.65948796911757
+        },
+        "delta_length": {
+          "n_seeds": 5,
+          "mean": 1.998,
+          "sd": 1.2899302306714102,
+          "se": 0.5768743364026515,
+          "t_critical": 2.7764,
+          "ci_low": 0.3963660924116783,
+          "ci_high": 3.5996339075883217
+        }
+      },
+      "var_reward": {
+        "delta_return": {
+          "n_seeds": 5,
+          "mean": -1.9000000000000017,
+          "sd": 5.2404408462462845e-15,
+          "se": 2.343596392854643e-15,
+          "t_critical": 2.7764,
+          "ci_low": -1.9000000000000081,
+          "ci_high": -1.8999999999999952
+        },
+        "delta_success_pct": {
+          "n_seeds": 5,
+          "mean": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "delta_length": {
+          "n_seeds": 5,
+          "mean": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        }
+      }
+    },
+    "reinforce": {
+      "var_start": {
+        "delta_return": {
+          "n_seeds": 5,
+          "mean": -4.861800000000004,
+          "sd": 1.7548320261495114,
+          "se": 0.7847847399127992,
+          "t_critical": 2.7764,
+          "ci_low": -7.0406763518939,
+          "ci_high": -2.6829236481061085
+        },
+        "delta_success_pct": {
+          "n_seeds": 5,
+          "mean": -23.4,
+          "sd": 11.76010204037363,
+          "se": 5.259277516921882,
+          "t_critical": 2.7764,
+          "ci_low": -38.00185809798191,
+          "ci_high": -8.798141902018084
+        },
+        "delta_length": {
+          "n_seeds": 5,
+          "mean": -1.1920000000000002,
+          "sd": 1.356805070745241,
+          "se": 0.6067816740805541,
+          "t_critical": 2.7764,
+          "ci_low": -2.8766686399172503,
+          "ci_high": 0.4926686399172502
+        }
+      },
+      "var_dynamics": {
+        "delta_return": {
+          "n_seeds": 5,
+          "mean": -7.578760000000004,
+          "sd": 0.06520374222389404,
+          "se": 0.029160000000000075,
+          "t_critical": 2.7764,
+          "ci_low": -7.659719824000004,
+          "ci_high": -7.497800176000005
+        },
+        "delta_success_pct": {
+          "n_seeds": 5,
+          "mean": -43.2,
+          "sd": 0.4472135954999516,
+          "se": 0.19999999999999715,
+          "t_critical": 2.7764,
+          "ci_low": -43.75527999999999,
+          "ci_high": -42.644720000000014
+        },
+        "delta_length": {
+          "n_seeds": 5,
+          "mean": 2.314,
+          "sd": 0.013416407864999248,
+          "se": 0.006000000000000227,
+          "t_critical": 2.7764,
+          "ci_low": 2.2973415999999993,
+          "ci_high": 2.330658400000001
+        }
+      },
+      "var_reward": {
+        "delta_return": {
+          "n_seeds": 5,
+          "mean": -1.9000000000000057,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": -1.9000000000000057,
+          "ci_high": -1.9000000000000057
+        },
+        "delta_success_pct": {
+          "n_seeds": 5,
+          "mean": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "delta_length": {
+          "n_seeds": 5,
+          "mean": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t_critical": 2.7764,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        }
+      }
+    }
+  },
+  "rankings_by_condition": {
+    "original": [
+      {
+        "method": "dp",
+        "mean_return": 13.319999999999993,
+        "mean_success_pct": 100.0,
+        "mean_length": 18.0,
+        "rank": 1
+      },
+      {
+        "method": "reinforce",
+        "mean_return": 11.640000000000004,
+        "mean_success_pct": 100.0,
+        "mean_length": 10.0,
+        "rank": 2
+      },
+      {
+        "method": "q_learning",
+        "mean_return": 11.388000000000002,
+        "mean_success_pct": 100.0,
+        "mean_length": 15.4,
+        "rank": 3
+      }
+    ],
+    "var_start": [
+      {
+        "method": "dp",
+        "mean_return": 13.443999999999999,
+        "mean_success_pct": 100.0,
+        "mean_length": 14.9,
+        "rank": 1
+      },
+      {
+        "method": "reinforce",
+        "mean_return": 6.778200000000001,
+        "mean_success_pct": 76.6,
+        "mean_length": 8.808000000000002,
+        "rank": 2
+      },
+      {
+        "method": "q_learning",
+        "mean_return": -0.9385999999999995,
+        "mean_success_pct": 24.0,
+        "mean_length": 31.654000000000003,
+        "rank": 3
+      }
+    ],
+    "var_dynamics": [
+      {
+        "method": "q_learning",
+        "mean_return": 4.22892,
+        "mean_success_pct": 57.0,
+        "mean_length": 17.398000000000003,
+        "rank": 1
+      },
+      {
+        "method": "reinforce",
+        "mean_return": 4.06124,
+        "mean_success_pct": 56.79999999999999,
+        "mean_length": 12.314,
+        "rank": 2
+      },
+      {
+        "method": "dp",
+        "mean_return": -0.4248000000000004,
+        "mean_success_pct": 18.2,
+        "mean_length": 17.773999999999997,
+        "rank": 3
+      }
+    ],
+    "var_reward": [
+      {
+        "method": "reinforce",
+        "mean_return": 9.739999999999998,
+        "mean_success_pct": 100.0,
+        "mean_length": 10.0,
+        "rank": 1
+      },
+      {
+        "method": "dp",
+        "mean_return": 9.519999999999996,
+        "mean_success_pct": 100.0,
+        "mean_length": 18.0,
+        "rank": 2
+      },
+      {
+        "method": "q_learning",
+        "mean_return": 9.488000000000001,
+        "mean_success_pct": 100.0,
+        "mean_length": 15.4,
+        "rank": 3
+      }
+    ]
+  },
+  "return_bootstrap": {
+    "n_resamples": 10000,
+    "bootstrap_seed": 999999,
+    "confidence_level": 0.95,
+    "single": {
+      "dp": {
+        "original": {
+          "point_estimate": 13.319999999999993,
+          "episode_only_bootstrap": {
+            "boot_mean": 13.320000000000006,
+            "ci_low": 13.320000000000002,
+            "ci_high": 13.320000000000002
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 13.320000000000006,
+            "ci_low": 13.320000000000002,
+            "ci_high": 13.320000000000002
+          }
+        },
+        "var_dynamics": {
+          "point_estimate": -0.4248000000000004,
+          "episode_only_bootstrap": {
+            "boot_mean": -0.4248045600000005,
+            "ci_low": -1.5933039999999998,
+            "ci_high": 0.8251259999999995
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -0.4243459360000004,
+            "ci_low": -1.5948440000000002,
+            "ci_high": 0.8316449999999994
+          }
+        },
+        "var_reward": {
+          "point_estimate": 9.519999999999996,
+          "episode_only_bootstrap": {
+            "boot_mean": 9.519999999999985,
+            "ci_low": 9.519999999999987,
+            "ci_high": 9.519999999999987
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 9.519999999999985,
+            "ci_low": 9.519999999999987,
+            "ci_high": 9.519999999999987
+          }
+        },
+        "var_start": {
+          "point_estimate": 13.443999999999999,
+          "episode_only_bootstrap": {
+            "boot_mean": 13.443967120000002,
+            "ci_low": 13.429200000000003,
+            "ci_high": 13.459199999999996
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 13.443967120000002,
+            "ci_low": 13.429200000000003,
+            "ci_high": 13.459199999999996
+          }
+        }
+      },
+      "q_learning": {
+        "original": {
+          "point_estimate": 11.388000000000002,
+          "episode_only_bootstrap": {
+            "boot_mean": 11.388000000000002,
+            "ci_low": 11.388,
+            "ci_high": 11.388
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 11.3880816,
+            "ci_low": 11.339999999999986,
+            "ci_high": 11.43200000000001
+          }
+        },
+        "var_dynamics": {
+          "point_estimate": 4.22892,
+          "episode_only_bootstrap": {
+            "boot_mean": 4.232592063999999,
+            "ci_low": 3.3324729999999994,
+            "ci_high": 5.116462999999999
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 4.238514963999999,
+            "ci_low": 3.0113190000000007,
+            "ci_high": 5.409608999999999
+          }
+        },
+        "var_reward": {
+          "point_estimate": 9.488000000000001,
+          "episode_only_bootstrap": {
+            "boot_mean": 9.487999999999996,
+            "ci_low": 9.487999999999994,
+            "ci_high": 9.487999999999994
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 9.488081599999994,
+            "ci_low": 9.43999999999999,
+            "ci_high": 9.531999999999986
+          }
+        },
+        "var_start": {
+          "point_estimate": -0.9385999999999995,
+          "episode_only_bootstrap": {
+            "boot_mean": -0.9450681839999996,
+            "ci_low": -2.268026999999998,
+            "ci_high": 0.43095399999999967
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -0.9451243639999993,
+            "ci_low": -2.2759909999999985,
+            "ci_high": 0.4249220000000002
+          }
+        }
+      },
+      "reinforce": {
+        "original": {
+          "point_estimate": 11.640000000000004,
+          "episode_only_bootstrap": {
+            "boot_mean": 11.64,
+            "ci_low": 11.640000000000002,
+            "ci_high": 11.640000000000002
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 11.64,
+            "ci_low": 11.640000000000002,
+            "ci_high": 11.640000000000002
+          }
+        },
+        "var_dynamics": {
+          "point_estimate": 4.06124,
+          "episode_only_bootstrap": {
+            "boot_mean": 4.062698472,
+            "ci_low": 2.5242299999999993,
+            "ci_high": 5.617899000000001
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 4.061870236,
+            "ci_low": 2.522165,
+            "ci_high": 5.608682000000002
+          }
+        },
+        "var_reward": {
+          "point_estimate": 9.739999999999998,
+          "episode_only_bootstrap": {
+            "boot_mean": 9.740000000000009,
+            "ci_low": 9.740000000000007,
+            "ci_high": 9.740000000000007
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 9.740000000000009,
+            "ci_low": 9.740000000000007,
+            "ci_high": 9.740000000000007
+          }
+        },
+        "var_start": {
+          "point_estimate": 6.778200000000001,
+          "episode_only_bootstrap": {
+            "boot_mean": 6.7872910999999965,
+            "ci_low": 5.758227999999998,
+            "ci_high": 7.771024999999995
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 6.8003214599999975,
+            "ci_low": 4.978313999999997,
+            "ci_high": 8.444542999999994
+          }
+        }
+      }
+    },
+    "variant_deltas": {
+      "dp": {
+        "var_dynamics": {
+          "point_delta": -13.744799999999994,
+          "episode_only_bootstrap": {
+            "boot_mean": -13.74480456,
+            "ci_low": -14.913304000000002,
+            "ci_high": -12.494874000000003,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -13.744345936000004,
+            "ci_low": -14.914844000000002,
+            "ci_high": -12.488355000000002,
+            "includes_zero": false
+          }
+        },
+        "var_reward": {
+          "point_delta": -3.799999999999997,
+          "episode_only_bootstrap": {
+            "boot_mean": -3.8000000000000145,
+            "ci_low": -3.800000000000015,
+            "ci_high": -3.800000000000015,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -3.8000000000000145,
+            "ci_low": -3.800000000000015,
+            "ci_high": -3.800000000000015,
+            "includes_zero": false
+          }
+        },
+        "var_start": {
+          "point_delta": 0.12400000000000588,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.12396711999999893,
+            "ci_low": 0.1092000000000013,
+            "ci_high": 0.13919999999999355,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.12396711999999893,
+            "ci_low": 0.1092000000000013,
+            "ci_high": 0.13919999999999355,
+            "includes_zero": false
+          }
+        }
+      },
+      "q_learning": {
+        "var_dynamics": {
+          "point_delta": -7.159080000000002,
+          "episode_only_bootstrap": {
+            "boot_mean": -7.155407936000001,
+            "ci_low": -8.055527000000001,
+            "ci_high": -6.271537000000001,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -7.149566636,
+            "ci_low": -8.359691000000005,
+            "ci_high": -5.991200000000007,
+            "includes_zero": false
+          }
+        },
+        "var_reward": {
+          "point_delta": -1.9000000000000004,
+          "episode_only_bootstrap": {
+            "boot_mean": -1.900000000000006,
+            "ci_low": -1.9000000000000057,
+            "ci_high": -1.9000000000000057,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -1.9000000000000048,
+            "ci_low": -1.9000000000000234,
+            "ci_high": -1.899999999999995,
+            "includes_zero": false
+          }
+        },
+        "var_start": {
+          "point_delta": -12.326600000000001,
+          "episode_only_bootstrap": {
+            "boot_mean": -12.333068183999998,
+            "ci_low": -13.656026999999998,
+            "ci_high": -10.957046,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -12.333205963999998,
+            "ci_low": -13.672245000000009,
+            "ci_high": -10.961626999999996,
+            "includes_zero": false
+          }
+        }
+      },
+      "reinforce": {
+        "var_dynamics": {
+          "point_delta": -7.578760000000004,
+          "episode_only_bootstrap": {
+            "boot_mean": -7.577301528000002,
+            "ci_low": -9.115770000000003,
+            "ci_high": -6.022101000000001,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -7.578129764000003,
+            "ci_low": -9.117835000000003,
+            "ci_high": -6.031318000000001,
+            "includes_zero": false
+          }
+        },
+        "var_reward": {
+          "point_delta": -1.9000000000000057,
+          "episode_only_bootstrap": {
+            "boot_mean": -1.8999999999999948,
+            "ci_low": -1.899999999999995,
+            "ci_high": -1.899999999999995,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -1.8999999999999948,
+            "ci_low": -1.899999999999995,
+            "ci_high": -1.899999999999995,
+            "includes_zero": false
+          }
+        },
+        "var_start": {
+          "point_delta": -4.861800000000003,
+          "episode_only_bootstrap": {
+            "boot_mean": -4.852708900000005,
+            "ci_low": -5.881772000000004,
+            "ci_high": -3.8689750000000074,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -4.839678540000006,
+            "ci_low": -6.661686000000006,
+            "ci_high": -3.195457000000009,
+            "includes_zero": false
+          }
+        }
+      }
+    },
+    "pairwise_method_diffs": {
+      "original": {
+        "dp_minus_q_learning": {
+          "point_diff": 1.9319999999999915,
+          "episode_only_bootstrap": {
+            "boot_mean": 1.9320000000000022,
+            "ci_low": 1.9320000000000022,
+            "ci_high": 1.9320000000000022,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 1.9319184000000038,
+            "ci_low": 1.8879999999999928,
+            "ci_high": 1.9800000000000164,
+            "includes_zero": false
+          }
+        },
+        "dp_minus_reinforce": {
+          "point_diff": 1.679999999999989,
+          "episode_only_bootstrap": {
+            "boot_mean": 1.6799999999999997,
+            "ci_low": 1.6799999999999997,
+            "ci_high": 1.6799999999999997,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 1.6799999999999997,
+            "ci_low": 1.6799999999999997,
+            "ci_high": 1.6799999999999997,
+            "includes_zero": false
+          }
+        },
+        "q_learning_minus_reinforce": {
+          "point_diff": -0.25200000000000244,
+          "episode_only_bootstrap": {
+            "boot_mean": -0.25200000000000244,
+            "ci_low": -0.25200000000000244,
+            "ci_high": -0.25200000000000244,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -0.2519184000000037,
+            "ci_low": -0.3000000000000167,
+            "ci_high": -0.20799999999999308,
+            "includes_zero": false
+          }
+        }
+      },
+      "var_dynamics": {
+        "dp_minus_q_learning": {
+          "point_diff": -4.65372,
+          "episode_only_bootstrap": {
+            "boot_mean": -4.6573966239999995,
+            "ci_low": -6.0095740000000015,
+            "ci_high": -3.284037,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -4.6628609,
+            "ci_low": -6.214434999999999,
+            "ci_high": -3.041081000000001,
+            "includes_zero": false
+          }
+        },
+        "dp_minus_reinforce": {
+          "point_diff": -4.48604,
+          "episode_only_bootstrap": {
+            "boot_mean": -4.487503032,
+            "ci_low": -6.108990999999999,
+            "ci_high": -2.808115,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -4.486216172000001,
+            "ci_low": -6.105162999999998,
+            "ci_high": -2.8115810000000003,
+            "includes_zero": false
+          }
+        },
+        "q_learning_minus_reinforce": {
+          "point_diff": 0.16767999999999983,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.16989359199999923,
+            "ci_low": -1.4394890000000022,
+            "ci_high": 1.7729309999999983,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.17664472799999925,
+            "ci_low": -1.6239000000000001,
+            "ci_high": 1.959225999999997,
+            "includes_zero": true
+          }
+        }
+      },
+      "var_reward": {
+        "dp_minus_q_learning": {
+          "point_diff": 0.0319999999999947,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.03199999999999292,
+            "ci_low": 0.03199999999999292,
+            "ci_high": 0.03199999999999292,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.031918399999993054,
+            "ci_low": -0.011999999999998678,
+            "ci_high": 0.07999999999999652,
+            "includes_zero": true
+          }
+        },
+        "dp_minus_reinforce": {
+          "point_diff": -0.22000000000000242,
+          "episode_only_bootstrap": {
+            "boot_mean": -0.22000000000002018,
+            "ci_low": -0.22000000000002018,
+            "ci_high": -0.22000000000002018,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -0.22000000000002018,
+            "ci_low": -0.22000000000002018,
+            "ci_high": -0.22000000000002018,
+            "includes_zero": false
+          }
+        },
+        "q_learning_minus_reinforce": {
+          "point_diff": -0.2519999999999971,
+          "episode_only_bootstrap": {
+            "boot_mean": -0.2520000000000131,
+            "ci_low": -0.2520000000000131,
+            "ci_high": -0.2520000000000131,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -0.2519184000000132,
+            "ci_low": -0.3000000000000167,
+            "ci_high": -0.2080000000000215,
+            "includes_zero": false
+          }
+        }
+      },
+      "var_start": {
+        "dp_minus_q_learning": {
+          "point_diff": 14.382599999999998,
+          "episode_only_bootstrap": {
+            "boot_mean": 14.389035303999998,
+            "ci_low": 13.010670000000006,
+            "ci_high": 15.724788999999996,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 14.389091484000001,
+            "ci_low": 13.011738000000001,
+            "ci_high": 15.729989999999997,
+            "includes_zero": false
+          }
+        },
+        "dp_minus_reinforce": {
+          "point_diff": 6.665799999999998,
+          "episode_only_bootstrap": {
+            "boot_mean": 6.656676020000004,
+            "ci_low": 5.6692410000000075,
+            "ci_high": 7.692982999999997,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 6.643645660000005,
+            "ci_low": 5.001077000000006,
+            "ci_high": 8.468845999999997,
+            "includes_zero": false
+          }
+        },
+        "q_learning_minus_reinforce": {
+          "point_diff": -7.7168,
+          "episode_only_bootstrap": {
+            "boot_mean": -7.732359283999997,
+            "ci_low": -9.304629999999994,
+            "ci_high": -6.040467999999997,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -7.745445823999996,
+            "ci_low": -9.849364999999997,
+            "ci_high": -5.624179999999997,
+            "includes_zero": false
+          }
+        }
+      }
+    }
+  },
+  "success_bootstrap": {
+    "n_resamples": 10000,
+    "bootstrap_seed": 999999,
+    "confidence_level": 0.95,
+    "single": {
+      "dp": {
+        "original": {
+          "point_estimate": 100.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          }
+        },
+        "var_dynamics": {
+          "point_estimate": 18.2,
+          "episode_only_bootstrap": {
+            "boot_mean": 18.20508,
+            "ci_low": 11.0,
+            "ci_high": 25.8
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 18.20794,
+            "ci_low": 11.0,
+            "ci_high": 25.8
+          }
+        },
+        "var_reward": {
+          "point_estimate": 100.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          }
+        },
+        "var_start": {
+          "point_estimate": 100.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          }
+        }
+      },
+      "q_learning": {
+        "original": {
+          "point_estimate": 100.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          }
+        },
+        "var_dynamics": {
+          "point_estimate": 57.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 57.0248,
+            "ci_low": 51.4,
+            "ci_high": 62.6
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 57.06272,
+            "ci_low": 49.4,
+            "ci_high": 64.4
+          }
+        },
+        "var_reward": {
+          "point_estimate": 100.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          }
+        },
+        "var_start": {
+          "point_estimate": 24.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 23.9606,
+            "ci_low": 16.0,
+            "ci_high": 32.0
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 23.9606,
+            "ci_low": 16.0,
+            "ci_high": 32.0
+          }
+        }
+      },
+      "reinforce": {
+        "original": {
+          "point_estimate": 100.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          }
+        },
+        "var_dynamics": {
+          "point_estimate": 56.8,
+          "episode_only_bootstrap": {
+            "boot_mean": 56.80303999999999,
+            "ci_low": 47.0,
+            "ci_high": 66.6
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 56.79736,
+            "ci_low": 47.0,
+            "ci_high": 66.6
+          }
+        },
+        "var_reward": {
+          "point_estimate": 100.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          }
+        },
+        "var_start": {
+          "point_estimate": 76.6,
+          "episode_only_bootstrap": {
+            "boot_mean": 76.66122,
+            "ci_low": 69.8,
+            "ci_high": 83.0
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 76.74854,
+            "ci_low": 64.79500000000004,
+            "ci_high": 87.8
+          }
+        }
+      }
+    },
+    "variant_deltas": {
+      "dp": {
+        "var_dynamics": {
+          "point_delta": -81.8,
+          "episode_only_bootstrap": {
+            "boot_mean": -81.79491999999999,
+            "ci_low": -89.0,
+            "ci_high": -74.2,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -81.79205999999999,
+            "ci_low": -89.0,
+            "ci_high": -74.2,
+            "includes_zero": false
+          }
+        },
+        "var_reward": {
+          "point_delta": 0.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          }
+        },
+        "var_start": {
+          "point_delta": 0.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          }
+        }
+      },
+      "q_learning": {
+        "var_dynamics": {
+          "point_delta": -43.0,
+          "episode_only_bootstrap": {
+            "boot_mean": -42.9752,
+            "ci_low": -48.6,
+            "ci_high": -37.4,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -42.93728,
+            "ci_low": -50.6,
+            "ci_high": -35.599999999999994,
+            "includes_zero": false
+          }
+        },
+        "var_reward": {
+          "point_delta": 0.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          }
+        },
+        "var_start": {
+          "point_delta": -76.0,
+          "episode_only_bootstrap": {
+            "boot_mean": -76.0394,
+            "ci_low": -84.0,
+            "ci_high": -68.0,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -76.0394,
+            "ci_low": -84.0,
+            "ci_high": -68.0,
+            "includes_zero": false
+          }
+        }
+      },
+      "reinforce": {
+        "var_dynamics": {
+          "point_delta": -43.2,
+          "episode_only_bootstrap": {
+            "boot_mean": -43.19696,
+            "ci_low": -53.0,
+            "ci_high": -33.400000000000006,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -43.202639999999995,
+            "ci_low": -53.0,
+            "ci_high": -33.400000000000006,
+            "includes_zero": false
+          }
+        },
+        "var_reward": {
+          "point_delta": 0.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          }
+        },
+        "var_start": {
+          "point_delta": -23.400000000000006,
+          "episode_only_bootstrap": {
+            "boot_mean": -23.338780000000003,
+            "ci_low": -30.200000000000003,
+            "ci_high": -17.0,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -23.251459999999998,
+            "ci_low": -35.204999999999956,
+            "ci_high": -12.200000000000003,
+            "includes_zero": false
+          }
+        }
+      }
+    },
+    "pairwise_method_diffs": {
+      "original": {
+        "dp_minus_q_learning": {
+          "point_diff": 0.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          }
+        },
+        "dp_minus_reinforce": {
+          "point_diff": 0.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          }
+        },
+        "q_learning_minus_reinforce": {
+          "point_diff": 0.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          }
+        }
+      },
+      "var_dynamics": {
+        "dp_minus_q_learning": {
+          "point_diff": -38.8,
+          "episode_only_bootstrap": {
+            "boot_mean": -38.819720000000004,
+            "ci_low": -47.2,
+            "ci_high": -30.2,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -38.854780000000005,
+            "ci_low": -48.599999999999994,
+            "ci_high": -28.8,
+            "includes_zero": false
+          }
+        },
+        "dp_minus_reinforce": {
+          "point_diff": -38.599999999999994,
+          "episode_only_bootstrap": {
+            "boot_mean": -38.59796,
+            "ci_low": -49.2,
+            "ci_high": -27.8,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -38.58942,
+            "ci_low": -49.2,
+            "ci_high": -27.8,
+            "includes_zero": false
+          }
+        },
+        "q_learning_minus_reinforce": {
+          "point_diff": 0.20000000000000284,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.22176000000000096,
+            "ci_low": -9.999999999999993,
+            "ci_high": 10.399999999999999,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.26536000000000026,
+            "ci_low": -11.0,
+            "ci_high": 11.400000000000006,
+            "includes_zero": true
+          }
+        }
+      },
+      "var_reward": {
+        "dp_minus_q_learning": {
+          "point_diff": 0.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          }
+        },
+        "dp_minus_reinforce": {
+          "point_diff": 0.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          }
+        },
+        "q_learning_minus_reinforce": {
+          "point_diff": 0.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          }
+        }
+      },
+      "var_start": {
+        "dp_minus_q_learning": {
+          "point_diff": 76.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 76.0394,
+            "ci_low": 68.0,
+            "ci_high": 84.0,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 76.0394,
+            "ci_low": 68.0,
+            "ci_high": 84.0,
+            "includes_zero": false
+          }
+        },
+        "dp_minus_reinforce": {
+          "point_diff": 23.400000000000006,
+          "episode_only_bootstrap": {
+            "boot_mean": 23.338780000000003,
+            "ci_low": 17.0,
+            "ci_high": 30.200000000000003,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 23.251459999999998,
+            "ci_low": 12.200000000000003,
+            "ci_high": 35.20499999999993,
+            "includes_zero": false
+          }
+        },
+        "q_learning_minus_reinforce": {
+          "point_diff": -52.599999999999994,
+          "episode_only_bootstrap": {
+            "boot_mean": -52.700619999999994,
+            "ci_low": -63.2,
+            "ci_high": -41.599999999999994,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -52.78793999999999,
+            "ci_low": -66.8,
+            "ci_high": -38.400000000000006,
+            "includes_zero": false
+          }
+        }
+      }
+    }
+  },
+  "length_bootstrap": {
+    "n_resamples": 10000,
+    "bootstrap_seed": 999999,
+    "confidence_level": 0.95,
+    "single": {
+      "dp": {
+        "original": {
+          "point_estimate": 18.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 18.0,
+            "ci_low": 18.0,
+            "ci_high": 18.0
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 18.0,
+            "ci_low": 18.0,
+            "ci_high": 18.0
+          }
+        },
+        "var_dynamics": {
+          "point_estimate": 17.773999999999997,
+          "episode_only_bootstrap": {
+            "boot_mean": 17.770090999999997,
+            "ci_low": 16.216,
+            "ci_high": 19.358049999999995
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 17.7702556,
+            "ci_low": 16.20585,
+            "ci_high": 19.382099999999998
+          }
+        },
+        "var_reward": {
+          "point_estimate": 18.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 18.0,
+            "ci_low": 18.0,
+            "ci_high": 18.0
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 18.0,
+            "ci_low": 18.0,
+            "ci_high": 18.0
+          }
+        },
+        "var_start": {
+          "point_estimate": 14.9,
+          "episode_only_bootstrap": {
+            "boot_mean": 14.900821999999998,
+            "ci_low": 14.52,
+            "ci_high": 15.27
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 14.900821999999998,
+            "ci_low": 14.52,
+            "ci_high": 15.27
+          }
+        }
+      },
+      "q_learning": {
+        "original": {
+          "point_estimate": 15.4,
+          "episode_only_bootstrap": {
+            "boot_mean": 15.400000000000002,
+            "ci_low": 15.4,
+            "ci_high": 15.4
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 15.39736,
+            "ci_low": 14.2,
+            "ci_high": 16.4
+          }
+        },
+        "var_dynamics": {
+          "point_estimate": 17.398000000000003,
+          "episode_only_bootstrap": {
+            "boot_mean": 17.4037168,
+            "ci_low": 16.68995,
+            "ci_high": 18.144
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 17.402125799999997,
+            "ci_low": 16.112000000000002,
+            "ci_high": 18.65805
+          }
+        },
+        "var_reward": {
+          "point_estimate": 15.4,
+          "episode_only_bootstrap": {
+            "boot_mean": 15.400000000000002,
+            "ci_low": 15.4,
+            "ci_high": 15.4
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 15.39736,
+            "ci_low": 14.2,
+            "ci_high": 16.4
+          }
+        },
+        "var_start": {
+          "point_estimate": 31.654000000000003,
+          "episode_only_bootstrap": {
+            "boot_mean": 31.6738234,
+            "ci_low": 27.69995,
+            "ci_high": 35.546150000000004
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 31.6737606,
+            "ci_low": 27.68385,
+            "ci_high": 35.58
+          }
+        }
+      },
+      "reinforce": {
+        "original": {
+          "point_estimate": 10.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 10.0,
+            "ci_low": 10.0,
+            "ci_high": 10.0
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 10.0,
+            "ci_low": 10.0,
+            "ci_high": 10.0
+          }
+        },
+        "var_dynamics": {
+          "point_estimate": 12.314,
+          "episode_only_bootstrap": {
+            "boot_mean": 12.315761199999999,
+            "ci_low": 11.26,
+            "ci_high": 13.398000000000001
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 12.315586199999998,
+            "ci_low": 11.261999999999999,
+            "ci_high": 13.40005
+          }
+        },
+        "var_reward": {
+          "point_estimate": 10.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 10.0,
+            "ci_low": 10.0,
+            "ci_high": 10.0
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 10.0,
+            "ci_low": 10.0,
+            "ci_high": 10.0
+          }
+        },
+        "var_start": {
+          "point_estimate": 8.808000000000002,
+          "episode_only_bootstrap": {
+            "boot_mean": 8.782336599999999,
+            "ci_low": 6.382,
+            "ci_high": 11.538
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 8.786742199999999,
+            "ci_low": 6.166,
+            "ci_high": 11.77805
+          }
+        }
+      }
+    },
+    "variant_deltas": {
+      "dp": {
+        "var_dynamics": {
+          "point_delta": -0.22600000000000264,
+          "episode_only_bootstrap": {
+            "boot_mean": -0.22990899999999997,
+            "ci_low": -1.783999999999999,
+            "ci_high": 1.3580499999999964,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -0.2297444,
+            "ci_low": -1.794149999999999,
+            "ci_high": 1.3820999999999966,
+            "includes_zero": true
+          }
+        },
+        "var_reward": {
+          "point_delta": 0.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          }
+        },
+        "var_start": {
+          "point_delta": -3.0999999999999996,
+          "episode_only_bootstrap": {
+            "boot_mean": -3.0991779999999998,
+            "ci_low": -3.4800000000000004,
+            "ci_high": -2.7300000000000004,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -3.0991779999999998,
+            "ci_low": -3.4800000000000004,
+            "ci_high": -2.7300000000000004,
+            "includes_zero": false
+          }
+        }
+      },
+      "q_learning": {
+        "var_dynamics": {
+          "point_delta": 1.9980000000000029,
+          "episode_only_bootstrap": {
+            "boot_mean": 2.0037168,
+            "ci_low": 1.289949999999998,
+            "ci_high": 2.743999999999998,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 2.0047658,
+            "ci_low": 0.6040000000000026,
+            "ci_high": 3.3279999999999994,
+            "includes_zero": false
+          }
+        },
+        "var_reward": {
+          "point_delta": 0.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          }
+        },
+        "var_start": {
+          "point_delta": 16.254000000000005,
+          "episode_only_bootstrap": {
+            "boot_mean": 16.2738234,
+            "ci_low": 12.299949999999999,
+            "ci_high": 20.146150000000006,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 16.2764006,
+            "ci_low": 12.161700000000002,
+            "ci_high": 20.3221,
+            "includes_zero": false
+          }
+        }
+      },
+      "reinforce": {
+        "var_dynamics": {
+          "point_delta": 2.314,
+          "episode_only_bootstrap": {
+            "boot_mean": 2.3157612,
+            "ci_low": 1.2599999999999998,
+            "ci_high": 3.3980000000000015,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 2.3155862000000003,
+            "ci_low": 1.2619999999999987,
+            "ci_high": 3.40005,
+            "includes_zero": false
+          }
+        },
+        "var_reward": {
+          "point_delta": 0.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "includes_zero": true
+          }
+        },
+        "var_start": {
+          "point_delta": -1.1919999999999984,
+          "episode_only_bootstrap": {
+            "boot_mean": -1.2176633999999997,
+            "ci_low": -3.6180000000000003,
+            "ci_high": 1.5380000000000003,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -1.2132578,
+            "ci_low": -3.8339999999999996,
+            "ci_high": 1.7780499999999997,
+            "includes_zero": true
+          }
+        }
+      }
+    },
+    "pairwise_method_diffs": {
+      "original": {
+        "dp_minus_q_learning": {
+          "point_diff": 2.5999999999999996,
+          "episode_only_bootstrap": {
+            "boot_mean": 2.6,
+            "ci_low": 2.5999999999999996,
+            "ci_high": 2.5999999999999996,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 2.60264,
+            "ci_low": 1.6000000000000014,
+            "ci_high": 3.8000000000000007,
+            "includes_zero": false
+          }
+        },
+        "dp_minus_reinforce": {
+          "point_diff": 8.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 8.0,
+            "ci_low": 8.0,
+            "ci_high": 8.0,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 8.0,
+            "ci_low": 8.0,
+            "ci_high": 8.0,
+            "includes_zero": false
+          }
+        },
+        "q_learning_minus_reinforce": {
+          "point_diff": 5.4,
+          "episode_only_bootstrap": {
+            "boot_mean": 5.3999999999999995,
+            "ci_low": 5.4,
+            "ci_high": 5.4,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 5.39736,
+            "ci_low": 4.199999999999999,
+            "ci_high": 6.399999999999999,
+            "includes_zero": false
+          }
+        }
+      },
+      "var_dynamics": {
+        "dp_minus_q_learning": {
+          "point_diff": 0.3759999999999941,
+          "episode_only_bootstrap": {
+            "boot_mean": 0.3663742,
+            "ci_low": -1.266199999999993,
+            "ci_high": 2.0319999999999965,
+            "includes_zero": true
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 0.36812979999999995,
+            "ci_low": -1.5700000000000003,
+            "ci_high": 2.3760999999999997,
+            "includes_zero": true
+          }
+        },
+        "dp_minus_reinforce": {
+          "point_diff": 5.459999999999997,
+          "episode_only_bootstrap": {
+            "boot_mean": 5.454329799999999,
+            "ci_low": 4.0,
+            "ci_high": 6.97205,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 5.4546694,
+            "ci_low": 3.9799499999999974,
+            "ci_high": 6.982149999999995,
+            "includes_zero": false
+          }
+        },
+        "q_learning_minus_reinforce": {
+          "point_diff": 5.084000000000003,
+          "episode_only_bootstrap": {
+            "boot_mean": 5.0879556,
+            "ci_low": 3.967949999999997,
+            "ci_high": 6.203999999999997,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 5.0865396,
+            "ci_low": 3.532,
+            "ci_high": 6.607999999999997,
+            "includes_zero": false
+          }
+        }
+      },
+      "var_reward": {
+        "dp_minus_q_learning": {
+          "point_diff": 2.5999999999999996,
+          "episode_only_bootstrap": {
+            "boot_mean": 2.6,
+            "ci_low": 2.5999999999999996,
+            "ci_high": 2.5999999999999996,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 2.60264,
+            "ci_low": 1.6000000000000014,
+            "ci_high": 3.8000000000000007,
+            "includes_zero": false
+          }
+        },
+        "dp_minus_reinforce": {
+          "point_diff": 8.0,
+          "episode_only_bootstrap": {
+            "boot_mean": 8.0,
+            "ci_low": 8.0,
+            "ci_high": 8.0,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 8.0,
+            "ci_low": 8.0,
+            "ci_high": 8.0,
+            "includes_zero": false
+          }
+        },
+        "q_learning_minus_reinforce": {
+          "point_diff": 5.4,
+          "episode_only_bootstrap": {
+            "boot_mean": 5.3999999999999995,
+            "ci_low": 5.4,
+            "ci_high": 5.4,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 5.39736,
+            "ci_low": 4.199999999999999,
+            "ci_high": 6.399999999999999,
+            "includes_zero": false
+          }
+        }
+      },
+      "var_start": {
+        "dp_minus_q_learning": {
+          "point_diff": -16.754000000000005,
+          "episode_only_bootstrap": {
+            "boot_mean": -16.7730014,
+            "ci_low": -20.818050000000003,
+            "ci_high": -12.627999999999998,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": -16.7729386,
+            "ci_low": -20.868000000000002,
+            "ci_high": -12.627950000000004,
+            "includes_zero": false
+          }
+        },
+        "dp_minus_reinforce": {
+          "point_diff": 6.091999999999999,
+          "episode_only_bootstrap": {
+            "boot_mean": 6.1184854,
+            "ci_low": 3.4339999999999993,
+            "ci_high": 8.468,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 6.1140798,
+            "ci_low": 3.1919500000000007,
+            "ci_high": 8.681999999999999,
+            "includes_zero": false
+          }
+        },
+        "q_learning_minus_reinforce": {
+          "point_diff": 22.846000000000004,
+          "episode_only_bootstrap": {
+            "boot_mean": 22.8914868,
+            "ci_low": 17.9459,
+            "ci_high": 27.604200000000002,
+            "includes_zero": false
+          },
+          "hierarchical_bootstrap": {
+            "boot_mean": 22.887018400000002,
+            "ci_low": 17.84385,
+            "ci_high": 27.816250000000004,
+            "includes_zero": false
+          }
+        }
+      }
+    }
+  }
+}

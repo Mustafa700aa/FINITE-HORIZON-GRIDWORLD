@@ -1,0 +1,142 @@
+{
+  "all_verified": true,
+  "total_agents": 15,
+  "total_episodes_evaluated": 6000,
+  "records": [
+    {
+      "method": "dp",
+      "seed": 42,
+      "is_frozen": true,
+      "pre_hash": "a88afd8a1b14d1a69e74aa9732c6632c3aac2e843bd52d50542c00fa07f2dec8",
+      "post_hash": "a88afd8a1b14d1a69e74aa9732c6632c3aac2e843bd52d50542c00fa07f2dec8",
+      "hashes_match": true,
+      "episodes_evaluated": 400
+    },
+    {
+      "method": "dp",
+      "seed": 101,
+      "is_frozen": true,
+      "pre_hash": "1f8eb7b112822601f38818c80b73af30e4ba4bcacfe09fa64e9723d0c6f451f5",
+      "post_hash": "1f8eb7b112822601f38818c80b73af30e4ba4bcacfe09fa64e9723d0c6f451f5",
+      "hashes_match": true,
+      "episodes_evaluated": 400
+    },
+    {
+      "method": "dp",
+      "seed": 202,
+      "is_frozen": true,
+      "pre_hash": "376a194bc221b90164b3b38f058251c46079f8b5f673e787cee36a608c2f22a1",
+      "post_hash": "376a194bc221b90164b3b38f058251c46079f8b5f673e787cee36a608c2f22a1",
+      "hashes_match": true,
+      "episodes_evaluated": 400
+    },
+    {
+      "method": "dp",
+      "seed": 303,
+      "is_frozen": true,
+      "pre_hash": "15601e984e8f3848a00b456c09a48fe38b82dd322062cd5a1747b6470214cb85",
+      "post_hash": "15601e984e8f3848a00b456c09a48fe38b82dd322062cd5a1747b6470214cb85",
+      "hashes_match": true,
+      "episodes_evaluated": 400
+    },
+    {
+      "method": "dp",
+      "seed": 404,
+      "is_frozen": true,
+      "pre_hash": "99c2e0e7990c8b5e4210ba20d37907ae35e5c592fb23a724ed9d0085e4e98694",
+      "post_hash": "99c2e0e7990c8b5e4210ba20d37907ae35e5c592fb23a724ed9d0085e4e98694",
+      "hashes_match": true,
+      "episodes_evaluated": 400
+    },
+    {
+      "method": "q_learning",
+      "seed": 42,
+      "is_frozen": true,
+      "pre_hash": "9ed1a2b59c0f106ee4dbbe12b073b9cbba24afc05755a10ff7010453b04c9e49",
+      "post_hash": "9ed1a2b59c0f106ee4dbbe12b073b9cbba24afc05755a10ff7010453b04c9e49",
+      "hashes_match": true,
+      "episodes_evaluated": 400
+    },
+    {
+      "method": "q_learning",
+      "seed": 101,
+      "is_frozen": true,
+      "pre_hash": "6be68c2ebc27f35eca4f4a430440d28056133a2b6b761b65561379838dec5d34",
+      "post_hash": "6be68c2ebc27f35eca4f4a430440d28056133a2b6b761b65561379838dec5d34",
+      "hashes_match": true,
+      "episodes_evaluated": 400
+    },
+    {
+      "method": "q_learning",
+      "seed": 202,
+      "is_frozen": true,
+      "pre_hash": "b9a27cfbe4218cf16ff009d23ede857cfe5d7115ef006f76b1c3a99fcf0be63b",
+      "post_hash": "b9a27cfbe4218cf16ff009d23ede857cfe5d7115ef006f76b1c3a99fcf0be63b",
+      "hashes_match": true,
+      "episodes_evaluated": 400
+    },
+    {
+      "method": "q_learning",
+      "seed": 303,
+      "is_frozen": true,
+      "pre_hash": "992dacff240733a7192d1b731f723e1843123d4cf616f933fe3b32cf23b4b287",
+      "post_hash": "992dacff240733a7192d1b731f723e1843123d4cf616f933fe3b32cf23b4b287",
+      "hashes_match": true,
+      "episodes_evaluated": 400
+    },
+    {
+      "method": "q_learning",
+      "seed": 404,
+      "is_frozen": true,
+      "pre_hash": "f94bec25f89c4aee61a0cd2b07f2efedf494be4a5d19a7a32b97174dffdafe0c",
+      "post_hash": "f94bec25f89c4aee61a0cd2b07f2efedf494be4a5d19a7a32b97174dffdafe0c",
+      "hashes_match": true,
+      "episodes_evaluated": 400
+    },
+    {
+      "method": "reinforce",
+      "seed": 42,
+      "is_frozen": true,
+      "pre_hash": "f67019e48488e01fef02bc52138dd5c377d51fdf570e2c298edc81fcd1b53f53",
+      "post_hash": "f67019e48488e01fef02bc52138dd5c377d51fdf570e2c298edc81fcd1b53f53",
+      "hashes_match": true,
+      "episodes_evaluated": 400
+    },
+    {
+      "method": "reinforce",
+      "seed": 101,
+      "is_frozen": true,
+      "pre_hash": "e2e2eb6781be1540032f8e3118c2d1b0dee6410e0244eadf7194d8a733dbbc24",
+      "post_hash": "e2e2eb6781be1540032f8e3118c2d1b0dee6410e0244eadf7194d8a733dbbc24",
+      "hashes_match": true,
+      "episodes_evaluated": 400
+    },
+    {
+      "method": "reinforce",
+      "seed": 202,
+      "is_frozen": true,
+      "pre_hash": "3f3f1776dcb8e3f0ee637283c7f23f3c53d0fc4fd7f4ea72ce198196ac3fea18",
+      "post_hash": "3f3f1776dcb8e3f0ee637283c7f23f3c53d0fc4fd7f4ea72ce198196ac3fea18",
+      "hashes_match": true,
+      "episodes_evaluated": 400
+    },
+    {
+      "method": "reinforce",
+      "seed": 303,
+      "is_frozen": true,
+      "pre_hash": "f4022db6420943aaa486089aaae1274975bd635ee8edccaa88570cd9c3e30fdb",
+      "post_hash": "f4022db6420943aaa486089aaae1274975bd635ee8edccaa88570cd9c3e30fdb",
+      "hashes_match": true,
+      "episodes_evaluated": 400
+    },
+    {
+      "method": "reinforce",
+      "seed": 404,
+      "is_frozen": true,
+      "pre_hash": "79787fd6b5580d1859bad81dacb2a7e56b49b30016a951b474802e1b59cc86e5",
+      "post_hash": "79787fd6b5580d1859bad81dacb2a7e56b49b30016a951b474802e1b59cc86e5",
+      "hashes_match": true,
+      "episodes_evaluated": 400
+    }
+  ]
+}

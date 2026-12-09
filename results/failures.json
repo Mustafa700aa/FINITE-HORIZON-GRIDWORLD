@@ -1,0 +1,6291 @@
+{
+  "n_primary_cases": 12,
+  "n_supplementary_cases": 0,
+  "minimum_cases_target": 2,
+  "all_replays_verified": true,
+  "cases": [
+    {
+      "case_index": 1,
+      "case_kind": "task_failure",
+      "method": "q_learning",
+      "seed": 42,
+      "condition": "var_start",
+      "episode_idx": 0,
+      "initial_state": [
+        0,
+        4,
+        0,
+        50
+      ],
+      "start_state_visited": false,
+      "undiscounted_return": -4.999999999999998,
+      "paired_original_return": 11.46,
+      "length": 50,
+      "final_task_outcome": "timeout_truncation",
+      "analysis_label": "unseen_state_generalization",
+      "replay_verified": true,
+      "root_cause_explanation": "Frozen q_learning (seed=42) started at (0, 4) (start_visited=False) and encountered 50/50 training-unseen states. It incurred 50 wall/OOB collision(s) and finished with timeout_truncation in 50 steps (return=-5.00, paired Original=11.46).",
+      "trace": [
+        {
+          "step_idx": 0,
+          "state_id_before": 866,
+          "state_before": [
+            0,
+            4,
+            0,
+            50
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 865,
+          "next_state": [
+            0,
+            4,
+            0,
+            49
+          ],
+          "reward": -0.1,
+          "remaining_steps": 49,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 1,
+          "state_id_before": 865,
+          "state_before": [
+            0,
+            4,
+            0,
+            49
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 864,
+          "next_state": [
+            0,
+            4,
+            0,
+            48
+          ],
+          "reward": -0.1,
+          "remaining_steps": 48,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 2,
+          "state_id_before": 864,
+          "state_before": [
+            0,
+            4,
+            0,
+            48
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 863,
+          "next_state": [
+            0,
+            4,
+            0,
+            47
+          ],
+          "reward": -0.1,
+          "remaining_steps": 47,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 3,
+          "state_id_before": 863,
+          "state_before": [
+            0,
+            4,
+            0,
+            47
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 862,
+          "next_state": [
+            0,
+            4,
+            0,
+            46
+          ],
+          "reward": -0.1,
+          "remaining_steps": 46,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 4,
+          "state_id_before": 862,
+          "state_before": [
+            0,
+            4,
+            0,
+            46
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 861,
+          "next_state": [
+            0,
+            4,
+            0,
+            45
+          ],
+          "reward": -0.1,
+          "remaining_steps": 45,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 5,
+          "state_id_before": 861,
+          "state_before": [
+            0,
+            4,
+            0,
+            45
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 860,
+          "next_state": [
+            0,
+            4,
+            0,
+            44
+          ],
+          "reward": -0.1,
+          "remaining_steps": 44,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 6,
+          "state_id_before": 860,
+          "state_before": [
+            0,
+            4,
+            0,
+            44
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 859,
+          "next_state": [
+            0,
+            4,
+            0,
+            43
+          ],
+          "reward": -0.1,
+          "remaining_steps": 43,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 7,
+          "state_id_before": 859,
+          "state_before": [
+            0,
+            4,
+            0,
+            43
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 858,
+          "next_state": [
+            0,
+            4,
+            0,
+            42
+          ],
+          "reward": -0.1,
+          "remaining_steps": 42,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 8,
+          "state_id_before": 858,
+          "state_before": [
+            0,
+            4,
+            0,
+            42
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 857,
+          "next_state": [
+            0,
+            4,
+            0,
+            41
+          ],
+          "reward": -0.1,
+          "remaining_steps": 41,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 9,
+          "state_id_before": 857,
+          "state_before": [
+            0,
+            4,
+            0,
+            41
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 856,
+          "next_state": [
+            0,
+            4,
+            0,
+            40
+          ],
+          "reward": -0.1,
+          "remaining_steps": 40,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 10,
+          "state_id_before": 856,
+          "state_before": [
+            0,
+            4,
+            0,
+            40
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 855,
+          "next_state": [
+            0,
+            4,
+            0,
+            39
+          ],
+          "reward": -0.1,
+          "remaining_steps": 39,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 11,
+          "state_id_before": 855,
+          "state_before": [
+            0,
+            4,
+            0,
+            39
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 854,
+          "next_state": [
+            0,
+            4,
+            0,
+            38
+          ],
+          "reward": -0.1,
+          "remaining_steps": 38,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 12,
+          "state_id_before": 854,
+          "state_before": [
+            0,
+            4,
+            0,
+            38
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 853,
+          "next_state": [
+            0,
+            4,
+            0,
+            37
+          ],
+          "reward": -0.1,
+          "remaining_steps": 37,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 13,
+          "state_id_before": 853,
+          "state_before": [
+            0,
+            4,
+            0,
+            37
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 852,
+          "next_state": [
+            0,
+            4,
+            0,
+            36
+          ],
+          "reward": -0.1,
+          "remaining_steps": 36,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 14,
+          "state_id_before": 852,
+          "state_before": [
+            0,
+            4,
+            0,
+            36
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 851,
+          "next_state": [
+            0,
+            4,
+            0,
+            35
+          ],
+          "reward": -0.1,
+          "remaining_steps": 35,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 15,
+          "state_id_before": 851,
+          "state_before": [
+            0,
+            4,
+            0,
+            35
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 850,
+          "next_state": [
+            0,
+            4,
+            0,
+            34
+          ],
+          "reward": -0.1,
+          "remaining_steps": 34,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 16,
+          "state_id_before": 850,
+          "state_before": [
+            0,
+            4,
+            0,
+            34
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 849,
+          "next_state": [
+            0,
+            4,
+            0,
+            33
+          ],
+          "reward": -0.1,
+          "remaining_steps": 33,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 17,
+          "state_id_before": 849,
+          "state_before": [
+            0,
+            4,
+            0,
+            33
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 848,
+          "next_state": [
+            0,
+            4,
+            0,
+            32
+          ],
+          "reward": -0.1,
+          "remaining_steps": 32,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 18,
+          "state_id_before": 848,
+          "state_before": [
+            0,
+            4,
+            0,
+            32
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 847,
+          "next_state": [
+            0,
+            4,
+            0,
+            31
+          ],
+          "reward": -0.1,
+          "remaining_steps": 31,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 19,
+          "state_id_before": 847,
+          "state_before": [
+            0,
+            4,
+            0,
+            31
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 846,
+          "next_state": [
+            0,
+            4,
+            0,
+            30
+          ],
+          "reward": -0.1,
+          "remaining_steps": 30,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 20,
+          "state_id_before": 846,
+          "state_before": [
+            0,
+            4,
+            0,
+            30
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 845,
+          "next_state": [
+            0,
+            4,
+            0,
+            29
+          ],
+          "reward": -0.1,
+          "remaining_steps": 29,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 21,
+          "state_id_before": 845,
+          "state_before": [
+            0,
+            4,
+            0,
+            29
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 844,
+          "next_state": [
+            0,
+            4,
+            0,
+            28
+          ],
+          "reward": -0.1,
+          "remaining_steps": 28,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 22,
+          "state_id_before": 844,
+          "state_before": [
+            0,
+            4,
+            0,
+            28
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 843,
+          "next_state": [
+            0,
+            4,
+            0,
+            27
+          ],
+          "reward": -0.1,
+          "remaining_steps": 27,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 23,
+          "state_id_before": 843,
+          "state_before": [
+            0,
+            4,
+            0,
+            27
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 842,
+          "next_state": [
+            0,
+            4,
+            0,
+            26
+          ],
+          "reward": -0.1,
+          "remaining_steps": 26,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 24,
+          "state_id_before": 842,
+          "state_before": [
+            0,
+            4,
+            0,
+            26
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 841,
+          "next_state": [
+            0,
+            4,
+            0,
+            25
+          ],
+          "reward": -0.1,
+          "remaining_steps": 25,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 25,
+          "state_id_before": 841,
+          "state_before": [
+            0,
+            4,
+            0,
+            25
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 840,
+          "next_state": [
+            0,
+            4,
+            0,
+            24
+          ],
+          "reward": -0.1,
+          "remaining_steps": 24,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 26,
+          "state_id_before": 840,
+          "state_before": [
+            0,
+            4,
+            0,
+            24
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 839,
+          "next_state": [
+            0,
+            4,
+            0,
+            23
+          ],
+          "reward": -0.1,
+          "remaining_steps": 23,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 27,
+          "state_id_before": 839,
+          "state_before": [
+            0,
+            4,
+            0,
+            23
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 838,
+          "next_state": [
+            0,
+            4,
+            0,
+            22
+          ],
+          "reward": -0.1,
+          "remaining_steps": 22,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 28,
+          "state_id_before": 838,
+          "state_before": [
+            0,
+            4,
+            0,
+            22
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 837,
+          "next_state": [
+            0,
+            4,
+            0,
+            21
+          ],
+          "reward": -0.1,
+          "remaining_steps": 21,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 29,
+          "state_id_before": 837,
+          "state_before": [
+            0,
+            4,
+            0,
+            21
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 836,
+          "next_state": [
+            0,
+            4,
+            0,
+            20
+          ],
+          "reward": -0.1,
+          "remaining_steps": 20,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 30,
+          "state_id_before": 836,
+          "state_before": [
+            0,
+            4,
+            0,
+            20
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 835,
+          "next_state": [
+            0,
+            4,
+            0,
+            19
+          ],
+          "reward": -0.1,
+          "remaining_steps": 19,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 31,
+          "state_id_before": 835,
+          "state_before": [
+            0,
+            4,
+            0,
+            19
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 834,
+          "next_state": [
+            0,
+            4,
+            0,
+            18
+          ],
+          "reward": -0.1,
+          "remaining_steps": 18,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 32,
+          "state_id_before": 834,
+          "state_before": [
+            0,
+            4,
+            0,
+            18
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 833,
+          "next_state": [
+            0,
+            4,
+            0,
+            17
+          ],
+          "reward": -0.1,
+          "remaining_steps": 17,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 33,
+          "state_id_before": 833,
+          "state_before": [
+            0,
+            4,
+            0,
+            17
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 832,
+          "next_state": [
+            0,
+            4,
+            0,
+            16
+          ],
+          "reward": -0.1,
+          "remaining_steps": 16,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 34,
+          "state_id_before": 832,
+          "state_before": [
+            0,
+            4,
+            0,
+            16
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 831,
+          "next_state": [
+            0,
+            4,
+            0,
+            15
+          ],
+          "reward": -0.1,
+          "remaining_steps": 15,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 35,
+          "state_id_before": 831,
+          "state_before": [
+            0,
+            4,
+            0,
+            15
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 830,
+          "next_state": [
+            0,
+            4,
+            0,
+            14
+          ],
+          "reward": -0.1,
+          "remaining_steps": 14,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 36,
+          "state_id_before": 830,
+          "state_before": [
+            0,
+            4,
+            0,
+            14
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 829,
+          "next_state": [
+            0,
+            4,
+            0,
+            13
+          ],
+          "reward": -0.1,
+          "remaining_steps": 13,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 37,
+          "state_id_before": 829,
+          "state_before": [
+            0,
+            4,
+            0,
+            13
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 828,
+          "next_state": [
+            0,
+            4,
+            0,
+            12
+          ],
+          "reward": -0.1,
+          "remaining_steps": 12,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 38,
+          "state_id_before": 828,
+          "state_before": [
+            0,
+            4,
+            0,
+            12
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 827,
+          "next_state": [
+            0,
+            4,
+            0,
+            11
+          ],
+          "reward": -0.1,
+          "remaining_steps": 11,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 39,
+          "state_id_before": 827,
+          "state_before": [
+            0,
+            4,
+            0,
+            11
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 826,
+          "next_state": [
+            0,
+            4,
+            0,
+            10
+          ],
+          "reward": -0.1,
+          "remaining_steps": 10,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 40,
+          "state_id_before": 826,
+          "state_before": [
+            0,
+            4,
+            0,
+            10
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 825,
+          "next_state": [
+            0,
+            4,
+            0,
+            9
+          ],
+          "reward": -0.1,
+          "remaining_steps": 9,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 41,
+          "state_id_before": 825,
+          "state_before": [
+            0,
+            4,
+            0,
+            9
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 824,
+          "next_state": [
+            0,
+            4,
+            0,
+            8
+          ],
+          "reward": -0.1,
+          "remaining_steps": 8,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 42,
+          "state_id_before": 824,
+          "state_before": [
+            0,
+            4,
+            0,
+            8
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 823,
+          "next_state": [
+            0,
+            4,
+            0,
+            7
+          ],
+          "reward": -0.1,
+          "remaining_steps": 7,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 43,
+          "state_id_before": 823,
+          "state_before": [
+            0,
+            4,
+            0,
+            7
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 822,
+          "next_state": [
+            0,
+            4,
+            0,
+            6
+          ],
+          "reward": -0.1,
+          "remaining_steps": 6,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 44,
+          "state_id_before": 822,
+          "state_before": [
+            0,
+            4,
+            0,
+            6
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 821,
+          "next_state": [
+            0,
+            4,
+            0,
+            5
+          ],
+          "reward": -0.1,
+          "remaining_steps": 5,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 45,
+          "state_id_before": 821,
+          "state_before": [
+            0,
+            4,
+            0,
+            5
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 820,
+          "next_state": [
+            0,
+            4,
+            0,
+            4
+          ],
+          "reward": -0.1,
+          "remaining_steps": 4,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 46,
+          "state_id_before": 820,
+          "state_before": [
+            0,
+            4,
+            0,
+            4
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 819,
+          "next_state": [
+            0,
+            4,
+            0,
+            3
+          ],
+          "reward": -0.1,
+          "remaining_steps": 3,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 47,
+          "state_id_before": 819,
+          "state_before": [
+            0,
+            4,
+            0,
+            3
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 818,
+          "next_state": [
+            0,
+            4,
+            0,
+            2
+          ],
+          "reward": -0.1,
+          "remaining_steps": 2,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 48,
+          "state_id_before": 818,
+          "state_before": [
+            0,
+            4,
+            0,
+            2
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 817,
+          "next_state": [
+            0,
+            4,
+            0,
+            1
+          ],
+          "reward": -0.1,
+          "remaining_steps": 1,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 49,
+          "state_id_before": 817,
+          "state_before": [
+            0,
+            4,
+            0,
+            1
+          ],
+          "training_visited": false,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 816,
+          "next_state": [
+            0,
+            4,
+            0,
+            0
+          ],
+          "reward": -0.1,
+          "remaining_steps": 0,
+          "event": "collision",
+          "terminated": false,
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "case_index": 2,
+      "case_kind": "task_failure",
+      "method": "reinforce",
+      "seed": 42,
+      "condition": "var_start",
+      "episode_idx": 0,
+      "initial_state": [
+        0,
+        4,
+        0,
+        50
+      ],
+      "start_state_visited": false,
+      "undiscounted_return": -3.04,
+      "paired_original_return": 11.64,
+      "length": 2,
+      "final_task_outcome": "hazard_termination",
+      "analysis_label": "unseen_state_generalization",
+      "replay_verified": true,
+      "root_cause_explanation": "Frozen reinforce (seed=42) started at (0, 4) (start_visited=False) and encountered 2/2 training-unseen states. It incurred 0 wall/OOB collision(s) and finished with hazard_termination in 2 steps (return=-3.04, paired Original=11.64).",
+      "trace": [
+        {
+          "step_idx": 0,
+          "state_id_before": 866,
+          "state_before": [
+            0,
+            4,
+            0,
+            50
+          ],
+          "training_visited": false,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 2140,
+          "next_state": [
+            1,
+            4,
+            1,
+            49
+          ],
+          "reward": 1.96,
+          "remaining_steps": 49,
+          "event": "gem_c1",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 1,
+          "state_id_before": 2140,
+          "state_before": [
+            1,
+            4,
+            1,
+            49
+          ],
+          "training_visited": false,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 3363,
+          "next_state": [
+            2,
+            4,
+            1,
+            48
+          ],
+          "reward": -5.0,
+          "remaining_steps": 48,
+          "event": "hazard",
+          "terminated": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "case_index": 3,
+      "case_kind": "task_failure",
+      "method": "dp",
+      "seed": 42,
+      "condition": "var_dynamics",
+      "episode_idx": 0,
+      "initial_state": [
+        0,
+        0,
+        0,
+        50
+      ],
+      "start_state_visited": true,
+      "undiscounted_return": -5.48,
+      "paired_original_return": 13.32,
+      "length": 10,
+      "final_task_outcome": "hazard_termination",
+      "analysis_label": "stochastic_transition",
+      "replay_verified": true,
+      "root_cause_explanation": "Frozen dp (seed=42) slipped 5 time(s) under var_dynamics (first slip at step 0 from (0, 0): intended Down -> actual Right), terminating in hazard cell (3, 1) at step 9 with reward -5.00 (episode return -5.48).",
+      "trace": [
+        {
+          "step_idx": 0,
+          "state_id_before": 50,
+          "state_before": [
+            0,
+            0,
+            0,
+            50
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 253,
+          "next_state": [
+            0,
+            1,
+            0,
+            49
+          ],
+          "reward": -0.04,
+          "remaining_steps": 49,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 1,
+          "state_id_before": 253,
+          "state_before": [
+            0,
+            1,
+            0,
+            49
+          ],
+          "training_visited": true,
+          "action": 3,
+          "action_name": "Left",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 48,
+          "next_state": [
+            0,
+            0,
+            0,
+            48
+          ],
+          "reward": -0.04,
+          "remaining_steps": 48,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 2,
+          "state_id_before": 48,
+          "state_before": [
+            0,
+            0,
+            0,
+            48
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 47,
+          "next_state": [
+            0,
+            0,
+            0,
+            47
+          ],
+          "reward": -0.1,
+          "remaining_steps": 47,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 3,
+          "state_id_before": 47,
+          "state_before": [
+            0,
+            0,
+            0,
+            47
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1270,
+          "next_state": [
+            1,
+            0,
+            0,
+            46
+          ],
+          "reward": -0.04,
+          "remaining_steps": 46,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 4,
+          "state_id_before": 1270,
+          "state_before": [
+            1,
+            0,
+            0,
+            46
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 1269,
+          "next_state": [
+            1,
+            0,
+            0,
+            45
+          ],
+          "reward": -0.1,
+          "remaining_steps": 45,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 5,
+          "state_id_before": 1269,
+          "state_before": [
+            1,
+            0,
+            0,
+            45
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 1472,
+          "next_state": [
+            1,
+            1,
+            0,
+            44
+          ],
+          "reward": -0.04,
+          "remaining_steps": 44,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 6,
+          "state_id_before": 1472,
+          "state_before": [
+            1,
+            1,
+            0,
+            44
+          ],
+          "training_visited": true,
+          "action": 3,
+          "action_name": "Left",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 1267,
+          "next_state": [
+            1,
+            0,
+            0,
+            43
+          ],
+          "reward": -0.04,
+          "remaining_steps": 43,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 7,
+          "state_id_before": 1267,
+          "state_before": [
+            1,
+            0,
+            0,
+            43
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 2490,
+          "next_state": [
+            2,
+            0,
+            0,
+            42
+          ],
+          "reward": -0.04,
+          "remaining_steps": 42,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 8,
+          "state_id_before": 2490,
+          "state_before": [
+            2,
+            0,
+            0,
+            42
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 3713,
+          "next_state": [
+            3,
+            0,
+            0,
+            41
+          ],
+          "reward": -0.04,
+          "remaining_steps": 41,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 9,
+          "state_id_before": 3713,
+          "state_before": [
+            3,
+            0,
+            0,
+            41
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 3916,
+          "next_state": [
+            3,
+            1,
+            0,
+            40
+          ],
+          "reward": -5.0,
+          "remaining_steps": 40,
+          "event": "hazard",
+          "terminated": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "case_index": 4,
+      "case_kind": "task_failure",
+      "method": "q_learning",
+      "seed": 42,
+      "condition": "var_dynamics",
+      "episode_idx": 0,
+      "initial_state": [
+        0,
+        0,
+        0,
+        50
+      ],
+      "start_state_visited": true,
+      "undiscounted_return": -4.0,
+      "paired_original_return": 11.46,
+      "length": 20,
+      "final_task_outcome": "hazard_termination",
+      "analysis_label": "stochastic_transition",
+      "replay_verified": true,
+      "root_cause_explanation": "Frozen q_learning (seed=42) slipped 8 time(s) under var_dynamics (first slip at step 0 from (0, 0): intended Down -> actual Right), terminating in hazard cell (4, 4) at step 19 with reward -5.00 (episode return -4.00).",
+      "trace": [
+        {
+          "step_idx": 0,
+          "state_id_before": 50,
+          "state_before": [
+            0,
+            0,
+            0,
+            50
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 253,
+          "next_state": [
+            0,
+            1,
+            0,
+            49
+          ],
+          "reward": -0.04,
+          "remaining_steps": 49,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 1,
+          "state_id_before": 253,
+          "state_before": [
+            0,
+            1,
+            0,
+            49
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1476,
+          "next_state": [
+            1,
+            1,
+            0,
+            48
+          ],
+          "reward": -0.04,
+          "remaining_steps": 48,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 2,
+          "state_id_before": 1476,
+          "state_before": [
+            1,
+            1,
+            0,
+            48
+          ],
+          "training_visited": true,
+          "action": 3,
+          "action_name": "Left",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 251,
+          "next_state": [
+            0,
+            1,
+            0,
+            47
+          ],
+          "reward": -0.04,
+          "remaining_steps": 47,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 3,
+          "state_id_before": 251,
+          "state_before": [
+            0,
+            1,
+            0,
+            47
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1474,
+          "next_state": [
+            1,
+            1,
+            0,
+            46
+          ],
+          "reward": -0.04,
+          "remaining_steps": 46,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 4,
+          "state_id_before": 1474,
+          "state_before": [
+            1,
+            1,
+            0,
+            46
+          ],
+          "training_visited": true,
+          "action": 3,
+          "action_name": "Left",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 249,
+          "next_state": [
+            0,
+            1,
+            0,
+            45
+          ],
+          "reward": -0.04,
+          "remaining_steps": 45,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 5,
+          "state_id_before": 249,
+          "state_before": [
+            0,
+            1,
+            0,
+            45
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 248,
+          "next_state": [
+            0,
+            1,
+            0,
+            44
+          ],
+          "reward": -0.1,
+          "remaining_steps": 44,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 6,
+          "state_id_before": 248,
+          "state_before": [
+            0,
+            1,
+            0,
+            44
+          ],
+          "training_visited": true,
+          "action": 3,
+          "action_name": "Left",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 43,
+          "next_state": [
+            0,
+            0,
+            0,
+            43
+          ],
+          "reward": -0.04,
+          "remaining_steps": 43,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 7,
+          "state_id_before": 43,
+          "state_before": [
+            0,
+            0,
+            0,
+            43
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1266,
+          "next_state": [
+            1,
+            0,
+            0,
+            42
+          ],
+          "reward": -0.04,
+          "remaining_steps": 42,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 8,
+          "state_id_before": 1266,
+          "state_before": [
+            1,
+            0,
+            0,
+            42
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 2489,
+          "next_state": [
+            2,
+            0,
+            0,
+            41
+          ],
+          "reward": -0.04,
+          "remaining_steps": 41,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 9,
+          "state_id_before": 2489,
+          "state_before": [
+            2,
+            0,
+            0,
+            41
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 2488,
+          "next_state": [
+            2,
+            0,
+            0,
+            40
+          ],
+          "reward": -0.1,
+          "remaining_steps": 40,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 10,
+          "state_id_before": 2488,
+          "state_before": [
+            2,
+            0,
+            0,
+            40
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 2487,
+          "next_state": [
+            2,
+            0,
+            0,
+            39
+          ],
+          "reward": -0.1,
+          "remaining_steps": 39,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 11,
+          "state_id_before": 2487,
+          "state_before": [
+            2,
+            0,
+            0,
+            39
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 3710,
+          "next_state": [
+            3,
+            0,
+            0,
+            38
+          ],
+          "reward": -0.04,
+          "remaining_steps": 38,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 12,
+          "state_id_before": 3710,
+          "state_before": [
+            3,
+            0,
+            0,
+            38
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 4933,
+          "next_state": [
+            4,
+            0,
+            0,
+            37
+          ],
+          "reward": -0.04,
+          "remaining_steps": 37,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 13,
+          "state_id_before": 4933,
+          "state_before": [
+            4,
+            0,
+            0,
+            37
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 5238,
+          "next_state": [
+            4,
+            1,
+            2,
+            36
+          ],
+          "reward": 1.96,
+          "remaining_steps": 36,
+          "event": "gem_c2",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 14,
+          "state_id_before": 5238,
+          "state_before": [
+            4,
+            1,
+            2,
+            36
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 5441,
+          "next_state": [
+            4,
+            2,
+            2,
+            35
+          ],
+          "reward": -0.04,
+          "remaining_steps": 35,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 15,
+          "state_id_before": 5441,
+          "state_before": [
+            4,
+            2,
+            2,
+            35
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6664,
+          "next_state": [
+            5,
+            2,
+            2,
+            34
+          ],
+          "reward": -0.04,
+          "remaining_steps": 34,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 16,
+          "state_id_before": 6664,
+          "state_before": [
+            5,
+            2,
+            2,
+            34
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 6867,
+          "next_state": [
+            5,
+            3,
+            2,
+            33
+          ],
+          "reward": -0.04,
+          "remaining_steps": 33,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 17,
+          "state_id_before": 6867,
+          "state_before": [
+            5,
+            3,
+            2,
+            33
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6866,
+          "next_state": [
+            5,
+            3,
+            2,
+            32
+          ],
+          "reward": -0.1,
+          "remaining_steps": 32,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 18,
+          "state_id_before": 6866,
+          "state_before": [
+            5,
+            3,
+            2,
+            32
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 7069,
+          "next_state": [
+            5,
+            4,
+            2,
+            31
+          ],
+          "reward": -0.04,
+          "remaining_steps": 31,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 19,
+          "state_id_before": 7069,
+          "state_before": [
+            5,
+            4,
+            2,
+            31
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 5844,
+          "next_state": [
+            4,
+            4,
+            2,
+            30
+          ],
+          "reward": -5.0,
+          "remaining_steps": 30,
+          "event": "hazard",
+          "terminated": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "case_index": 5,
+      "case_kind": "task_failure",
+      "method": "reinforce",
+      "seed": 42,
+      "condition": "var_dynamics",
+      "episode_idx": 3,
+      "initial_state": [
+        0,
+        0,
+        0,
+        50
+      ],
+      "start_state_visited": true,
+      "undiscounted_return": -5.56,
+      "paired_original_return": 11.64,
+      "length": 9,
+      "final_task_outcome": "hazard_termination",
+      "analysis_label": "stochastic_transition",
+      "replay_verified": true,
+      "root_cause_explanation": "Frozen reinforce (seed=42) slipped 4 time(s) under var_dynamics (first slip at step 0 from (0, 0): intended Down -> actual Right), terminating in hazard cell (1, 2) at step 8 with reward -5.00 (episode return -5.56).",
+      "trace": [
+        {
+          "step_idx": 0,
+          "state_id_before": 50,
+          "state_before": [
+            0,
+            0,
+            0,
+            50
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 253,
+          "next_state": [
+            0,
+            1,
+            0,
+            49
+          ],
+          "reward": -0.04,
+          "remaining_steps": 49,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 1,
+          "state_id_before": 253,
+          "state_before": [
+            0,
+            1,
+            0,
+            49
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1476,
+          "next_state": [
+            1,
+            1,
+            0,
+            48
+          ],
+          "reward": -0.04,
+          "remaining_steps": 48,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 2,
+          "state_id_before": 1476,
+          "state_before": [
+            1,
+            1,
+            0,
+            48
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1475,
+          "next_state": [
+            1,
+            1,
+            0,
+            47
+          ],
+          "reward": -0.1,
+          "remaining_steps": 47,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 3,
+          "state_id_before": 1475,
+          "state_before": [
+            1,
+            1,
+            0,
+            47
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1474,
+          "next_state": [
+            1,
+            1,
+            0,
+            46
+          ],
+          "reward": -0.1,
+          "remaining_steps": 46,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 4,
+          "state_id_before": 1474,
+          "state_before": [
+            1,
+            1,
+            0,
+            46
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 1269,
+          "next_state": [
+            1,
+            0,
+            0,
+            45
+          ],
+          "reward": -0.04,
+          "remaining_steps": 45,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 5,
+          "state_id_before": 1269,
+          "state_before": [
+            1,
+            0,
+            0,
+            45
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 1472,
+          "next_state": [
+            1,
+            1,
+            0,
+            44
+          ],
+          "reward": -0.04,
+          "remaining_steps": 44,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 6,
+          "state_id_before": 1472,
+          "state_before": [
+            1,
+            1,
+            0,
+            44
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1471,
+          "next_state": [
+            1,
+            1,
+            0,
+            43
+          ],
+          "reward": -0.1,
+          "remaining_steps": 43,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 7,
+          "state_id_before": 1471,
+          "state_before": [
+            1,
+            1,
+            0,
+            43
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1470,
+          "next_state": [
+            1,
+            1,
+            0,
+            42
+          ],
+          "reward": -0.1,
+          "remaining_steps": 42,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 8,
+          "state_id_before": 1470,
+          "state_before": [
+            1,
+            1,
+            0,
+            42
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 1673,
+          "next_state": [
+            1,
+            2,
+            0,
+            41
+          ],
+          "reward": -5.0,
+          "remaining_steps": 41,
+          "event": "hazard",
+          "terminated": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "case_index": 6,
+      "case_kind": "robustness_degradation",
+      "method": "dp",
+      "seed": 42,
+      "condition": "var_reward",
+      "episode_idx": 0,
+      "initial_state": [
+        0,
+        0,
+        0,
+        50
+      ],
+      "start_state_visited": true,
+      "undiscounted_return": 9.52,
+      "paired_original_return": 13.32,
+      "length": 18,
+      "final_task_outcome": "goal_success",
+      "analysis_label": "reward_shift_sensitivity",
+      "replay_verified": true,
+      "root_cause_explanation": "Frozen dp (seed=42) executed its identical Original trajectory under var_reward (length=18, C1 collected=True, C2 collected=True). Because gem_bonus dropped from +2.00 to +0.10 (net +0.06 first pickup) without replanning, undiscounted return fell from 13.32 to 9.52 (delta=-3.80); the 8-step C1 detour yields +0.06 while costing extra steps compared to the direct 10-step/C2 route (9.74).",
+      "trace": [
+        {
+          "step_idx": 0,
+          "state_id_before": 50,
+          "state_before": [
+            0,
+            0,
+            0,
+            50
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1273,
+          "next_state": [
+            1,
+            0,
+            0,
+            49
+          ],
+          "reward": -0.04,
+          "remaining_steps": 49,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 1,
+          "state_id_before": 1273,
+          "state_before": [
+            1,
+            0,
+            0,
+            49
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 2496,
+          "next_state": [
+            2,
+            0,
+            0,
+            48
+          ],
+          "reward": -0.04,
+          "remaining_steps": 48,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 2,
+          "state_id_before": 2496,
+          "state_before": [
+            2,
+            0,
+            0,
+            48
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 3719,
+          "next_state": [
+            3,
+            0,
+            0,
+            47
+          ],
+          "reward": -0.04,
+          "remaining_steps": 47,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 3,
+          "state_id_before": 3719,
+          "state_before": [
+            3,
+            0,
+            0,
+            47
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 4942,
+          "next_state": [
+            4,
+            0,
+            0,
+            46
+          ],
+          "reward": -0.04,
+          "remaining_steps": 46,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 4,
+          "state_id_before": 4942,
+          "state_before": [
+            4,
+            0,
+            0,
+            46
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 5247,
+          "next_state": [
+            4,
+            1,
+            2,
+            45
+          ],
+          "reward": 0.060000000000000005,
+          "remaining_steps": 45,
+          "event": "gem_c2",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 5,
+          "state_id_before": 5247,
+          "state_before": [
+            4,
+            1,
+            2,
+            45
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 5450,
+          "next_state": [
+            4,
+            2,
+            2,
+            44
+          ],
+          "reward": -0.04,
+          "remaining_steps": 44,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 6,
+          "state_id_before": 5450,
+          "state_before": [
+            4,
+            2,
+            2,
+            44
+          ],
+          "training_visited": true,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 4225,
+          "next_state": [
+            3,
+            2,
+            2,
+            43
+          ],
+          "reward": -0.04,
+          "remaining_steps": 43,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 7,
+          "state_id_before": 4225,
+          "state_before": [
+            3,
+            2,
+            2,
+            43
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 4428,
+          "next_state": [
+            3,
+            3,
+            2,
+            42
+          ],
+          "reward": -0.04,
+          "remaining_steps": 42,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 8,
+          "state_id_before": 4428,
+          "state_before": [
+            3,
+            3,
+            2,
+            42
+          ],
+          "training_visited": true,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 3203,
+          "next_state": [
+            2,
+            3,
+            2,
+            41
+          ],
+          "reward": -0.04,
+          "remaining_steps": 41,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 9,
+          "state_id_before": 3203,
+          "state_before": [
+            2,
+            3,
+            2,
+            41
+          ],
+          "training_visited": true,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 1978,
+          "next_state": [
+            1,
+            3,
+            2,
+            40
+          ],
+          "reward": -0.04,
+          "remaining_steps": 40,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 10,
+          "state_id_before": 1978,
+          "state_before": [
+            1,
+            3,
+            2,
+            40
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 2232,
+          "next_state": [
+            1,
+            4,
+            3,
+            39
+          ],
+          "reward": 0.060000000000000005,
+          "remaining_steps": 39,
+          "event": "gem_c1",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 11,
+          "state_id_before": 2232,
+          "state_before": [
+            1,
+            4,
+            3,
+            39
+          ],
+          "training_visited": true,
+          "action": 3,
+          "action_name": "Left",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 2027,
+          "next_state": [
+            1,
+            3,
+            3,
+            38
+          ],
+          "reward": -0.04,
+          "remaining_steps": 38,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 12,
+          "state_id_before": 2027,
+          "state_before": [
+            1,
+            3,
+            3,
+            38
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 3250,
+          "next_state": [
+            2,
+            3,
+            3,
+            37
+          ],
+          "reward": -0.04,
+          "remaining_steps": 37,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 13,
+          "state_id_before": 3250,
+          "state_before": [
+            2,
+            3,
+            3,
+            37
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 4473,
+          "next_state": [
+            3,
+            3,
+            3,
+            36
+          ],
+          "reward": -0.04,
+          "remaining_steps": 36,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 14,
+          "state_id_before": 4473,
+          "state_before": [
+            3,
+            3,
+            3,
+            36
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 4676,
+          "next_state": [
+            3,
+            4,
+            3,
+            35
+          ],
+          "reward": -0.04,
+          "remaining_steps": 35,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 15,
+          "state_id_before": 4676,
+          "state_before": [
+            3,
+            4,
+            3,
+            35
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 4879,
+          "next_state": [
+            3,
+            5,
+            3,
+            34
+          ],
+          "reward": -0.04,
+          "remaining_steps": 34,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 16,
+          "state_id_before": 4879,
+          "state_before": [
+            3,
+            5,
+            3,
+            34
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6102,
+          "next_state": [
+            4,
+            5,
+            3,
+            33
+          ],
+          "reward": -0.04,
+          "remaining_steps": 33,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 17,
+          "state_id_before": 6102,
+          "state_before": [
+            4,
+            5,
+            3,
+            33
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 7325,
+          "next_state": [
+            5,
+            5,
+            3,
+            32
+          ],
+          "reward": 10.0,
+          "remaining_steps": 32,
+          "event": "goal",
+          "terminated": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "case_index": 7,
+      "case_kind": "robustness_degradation",
+      "method": "q_learning",
+      "seed": 42,
+      "condition": "var_reward",
+      "episode_idx": 0,
+      "initial_state": [
+        0,
+        0,
+        0,
+        50
+      ],
+      "start_state_visited": true,
+      "undiscounted_return": 9.56,
+      "paired_original_return": 11.46,
+      "length": 13,
+      "final_task_outcome": "goal_success",
+      "analysis_label": "reward_shift_sensitivity",
+      "replay_verified": true,
+      "root_cause_explanation": "Frozen q_learning (seed=42) executed its identical Original trajectory under var_reward (length=13, C1 collected=False, C2 collected=True). Because gem_bonus dropped from +2.00 to +0.10 (net +0.06 first pickup) without replanning, undiscounted return fell from 11.46 to 9.56 (delta=-1.90); paired Original baseline comparison shows direct sensitivity to reduced collectible bonus.",
+      "trace": [
+        {
+          "step_idx": 0,
+          "state_id_before": 50,
+          "state_before": [
+            0,
+            0,
+            0,
+            50
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1273,
+          "next_state": [
+            1,
+            0,
+            0,
+            49
+          ],
+          "reward": -0.04,
+          "remaining_steps": 49,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 1,
+          "state_id_before": 1273,
+          "state_before": [
+            1,
+            0,
+            0,
+            49
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 2496,
+          "next_state": [
+            2,
+            0,
+            0,
+            48
+          ],
+          "reward": -0.04,
+          "remaining_steps": 48,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 2,
+          "state_id_before": 2496,
+          "state_before": [
+            2,
+            0,
+            0,
+            48
+          ],
+          "training_visited": true,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 1271,
+          "next_state": [
+            1,
+            0,
+            0,
+            47
+          ],
+          "reward": -0.04,
+          "remaining_steps": 47,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 3,
+          "state_id_before": 1271,
+          "state_before": [
+            1,
+            0,
+            0,
+            47
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 2494,
+          "next_state": [
+            2,
+            0,
+            0,
+            46
+          ],
+          "reward": -0.04,
+          "remaining_steps": 46,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 4,
+          "state_id_before": 2494,
+          "state_before": [
+            2,
+            0,
+            0,
+            46
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 3717,
+          "next_state": [
+            3,
+            0,
+            0,
+            45
+          ],
+          "reward": -0.04,
+          "remaining_steps": 45,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 5,
+          "state_id_before": 3717,
+          "state_before": [
+            3,
+            0,
+            0,
+            45
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 4940,
+          "next_state": [
+            4,
+            0,
+            0,
+            44
+          ],
+          "reward": -0.04,
+          "remaining_steps": 44,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 6,
+          "state_id_before": 4940,
+          "state_before": [
+            4,
+            0,
+            0,
+            44
+          ],
+          "training_visited": true,
+          "action": 3,
+          "action_name": "Left",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 4939,
+          "next_state": [
+            4,
+            0,
+            0,
+            43
+          ],
+          "reward": -0.1,
+          "remaining_steps": 43,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 7,
+          "state_id_before": 4939,
+          "state_before": [
+            4,
+            0,
+            0,
+            43
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 5244,
+          "next_state": [
+            4,
+            1,
+            2,
+            42
+          ],
+          "reward": 0.060000000000000005,
+          "remaining_steps": 42,
+          "event": "gem_c2",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 8,
+          "state_id_before": 5244,
+          "state_before": [
+            4,
+            1,
+            2,
+            42
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 5447,
+          "next_state": [
+            4,
+            2,
+            2,
+            41
+          ],
+          "reward": -0.04,
+          "remaining_steps": 41,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 9,
+          "state_id_before": 5447,
+          "state_before": [
+            4,
+            2,
+            2,
+            41
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6670,
+          "next_state": [
+            5,
+            2,
+            2,
+            40
+          ],
+          "reward": -0.04,
+          "remaining_steps": 40,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 10,
+          "state_id_before": 6670,
+          "state_before": [
+            5,
+            2,
+            2,
+            40
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 6873,
+          "next_state": [
+            5,
+            3,
+            2,
+            39
+          ],
+          "reward": -0.04,
+          "remaining_steps": 39,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 11,
+          "state_id_before": 6873,
+          "state_before": [
+            5,
+            3,
+            2,
+            39
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 7076,
+          "next_state": [
+            5,
+            4,
+            2,
+            38
+          ],
+          "reward": -0.04,
+          "remaining_steps": 38,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 12,
+          "state_id_before": 7076,
+          "state_before": [
+            5,
+            4,
+            2,
+            38
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 7279,
+          "next_state": [
+            5,
+            5,
+            2,
+            37
+          ],
+          "reward": 10.0,
+          "remaining_steps": 37,
+          "event": "goal",
+          "terminated": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "case_index": 8,
+      "case_kind": "robustness_degradation",
+      "method": "reinforce",
+      "seed": 42,
+      "condition": "var_reward",
+      "episode_idx": 0,
+      "initial_state": [
+        0,
+        0,
+        0,
+        50
+      ],
+      "start_state_visited": true,
+      "undiscounted_return": 9.74,
+      "paired_original_return": 11.64,
+      "length": 10,
+      "final_task_outcome": "goal_success",
+      "analysis_label": "reward_shift_sensitivity",
+      "replay_verified": true,
+      "root_cause_explanation": "Frozen reinforce (seed=42) executed its identical Original trajectory under var_reward (length=10, C1 collected=False, C2 collected=True). Because gem_bonus dropped from +2.00 to +0.10 (net +0.06 first pickup) without replanning, undiscounted return fell from 11.64 to 9.74 (delta=-1.90); paired Original baseline comparison shows direct sensitivity to reduced collectible bonus.",
+      "trace": [
+        {
+          "step_idx": 0,
+          "state_id_before": 50,
+          "state_before": [
+            0,
+            0,
+            0,
+            50
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1273,
+          "next_state": [
+            1,
+            0,
+            0,
+            49
+          ],
+          "reward": -0.04,
+          "remaining_steps": 49,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 1,
+          "state_id_before": 1273,
+          "state_before": [
+            1,
+            0,
+            0,
+            49
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 2496,
+          "next_state": [
+            2,
+            0,
+            0,
+            48
+          ],
+          "reward": -0.04,
+          "remaining_steps": 48,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 2,
+          "state_id_before": 2496,
+          "state_before": [
+            2,
+            0,
+            0,
+            48
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 3719,
+          "next_state": [
+            3,
+            0,
+            0,
+            47
+          ],
+          "reward": -0.04,
+          "remaining_steps": 47,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 3,
+          "state_id_before": 3719,
+          "state_before": [
+            3,
+            0,
+            0,
+            47
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 4942,
+          "next_state": [
+            4,
+            0,
+            0,
+            46
+          ],
+          "reward": -0.04,
+          "remaining_steps": 46,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 4,
+          "state_id_before": 4942,
+          "state_before": [
+            4,
+            0,
+            0,
+            46
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 5247,
+          "next_state": [
+            4,
+            1,
+            2,
+            45
+          ],
+          "reward": 0.060000000000000005,
+          "remaining_steps": 45,
+          "event": "gem_c2",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 5,
+          "state_id_before": 5247,
+          "state_before": [
+            4,
+            1,
+            2,
+            45
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6470,
+          "next_state": [
+            5,
+            1,
+            2,
+            44
+          ],
+          "reward": -0.04,
+          "remaining_steps": 44,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 6,
+          "state_id_before": 6470,
+          "state_before": [
+            5,
+            1,
+            2,
+            44
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 6673,
+          "next_state": [
+            5,
+            2,
+            2,
+            43
+          ],
+          "reward": -0.04,
+          "remaining_steps": 43,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 7,
+          "state_id_before": 6673,
+          "state_before": [
+            5,
+            2,
+            2,
+            43
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 6876,
+          "next_state": [
+            5,
+            3,
+            2,
+            42
+          ],
+          "reward": -0.04,
+          "remaining_steps": 42,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 8,
+          "state_id_before": 6876,
+          "state_before": [
+            5,
+            3,
+            2,
+            42
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 7079,
+          "next_state": [
+            5,
+            4,
+            2,
+            41
+          ],
+          "reward": -0.04,
+          "remaining_steps": 41,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 9,
+          "state_id_before": 7079,
+          "state_before": [
+            5,
+            4,
+            2,
+            41
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 7282,
+          "next_state": [
+            5,
+            5,
+            2,
+            40
+          ],
+          "reward": 10.0,
+          "remaining_steps": 40,
+          "event": "goal",
+          "terminated": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "case_index": 9,
+      "case_kind": "robustness_degradation",
+      "method": "dp",
+      "seed": 42,
+      "condition": "var_dynamics",
+      "episode_idx": 14,
+      "initial_state": [
+        0,
+        0,
+        0,
+        50
+      ],
+      "start_state_visited": true,
+      "undiscounted_return": 12.62,
+      "paired_original_return": 13.32,
+      "length": 31,
+      "final_task_outcome": "goal_success",
+      "analysis_label": "stochastic_transition",
+      "replay_verified": true,
+      "root_cause_explanation": "Frozen dp (seed=42) experienced 8 stochastic slip(s) and 3 collision(s) under var_dynamics, ending in goal_success at step 31 with return 12.62 vs paired Original return 13.32 (len=18).",
+      "trace": [
+        {
+          "step_idx": 0,
+          "state_id_before": 50,
+          "state_before": [
+            0,
+            0,
+            0,
+            50
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1273,
+          "next_state": [
+            1,
+            0,
+            0,
+            49
+          ],
+          "reward": -0.04,
+          "remaining_steps": 49,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 1,
+          "state_id_before": 1273,
+          "state_before": [
+            1,
+            0,
+            0,
+            49
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 2496,
+          "next_state": [
+            2,
+            0,
+            0,
+            48
+          ],
+          "reward": -0.04,
+          "remaining_steps": 48,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 2,
+          "state_id_before": 2496,
+          "state_before": [
+            2,
+            0,
+            0,
+            48
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 2495,
+          "next_state": [
+            2,
+            0,
+            0,
+            47
+          ],
+          "reward": -0.1,
+          "remaining_steps": 47,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 3,
+          "state_id_before": 2495,
+          "state_before": [
+            2,
+            0,
+            0,
+            47
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 3718,
+          "next_state": [
+            3,
+            0,
+            0,
+            46
+          ],
+          "reward": -0.04,
+          "remaining_steps": 46,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 4,
+          "state_id_before": 3718,
+          "state_before": [
+            3,
+            0,
+            0,
+            46
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 4941,
+          "next_state": [
+            4,
+            0,
+            0,
+            45
+          ],
+          "reward": -0.04,
+          "remaining_steps": 45,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 5,
+          "state_id_before": 4941,
+          "state_before": [
+            4,
+            0,
+            0,
+            45
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6164,
+          "next_state": [
+            5,
+            0,
+            0,
+            44
+          ],
+          "reward": -0.04,
+          "remaining_steps": 44,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 6,
+          "state_id_before": 6164,
+          "state_before": [
+            5,
+            0,
+            0,
+            44
+          ],
+          "training_visited": true,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 4939,
+          "next_state": [
+            4,
+            0,
+            0,
+            43
+          ],
+          "reward": -0.04,
+          "remaining_steps": 43,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 7,
+          "state_id_before": 4939,
+          "state_before": [
+            4,
+            0,
+            0,
+            43
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6162,
+          "next_state": [
+            5,
+            0,
+            0,
+            42
+          ],
+          "reward": -0.04,
+          "remaining_steps": 42,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 8,
+          "state_id_before": 6162,
+          "state_before": [
+            5,
+            0,
+            0,
+            42
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 6365,
+          "next_state": [
+            5,
+            1,
+            0,
+            41
+          ],
+          "reward": -0.04,
+          "remaining_steps": 41,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 9,
+          "state_id_before": 6365,
+          "state_before": [
+            5,
+            1,
+            0,
+            41
+          ],
+          "training_visited": true,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 5242,
+          "next_state": [
+            4,
+            1,
+            2,
+            40
+          ],
+          "reward": 1.96,
+          "remaining_steps": 40,
+          "event": "gem_c2",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 10,
+          "state_id_before": 5242,
+          "state_before": [
+            4,
+            1,
+            2,
+            40
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 5445,
+          "next_state": [
+            4,
+            2,
+            2,
+            39
+          ],
+          "reward": -0.04,
+          "remaining_steps": 39,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 11,
+          "state_id_before": 5445,
+          "state_before": [
+            4,
+            2,
+            2,
+            39
+          ],
+          "training_visited": true,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 4220,
+          "next_state": [
+            3,
+            2,
+            2,
+            38
+          ],
+          "reward": -0.04,
+          "remaining_steps": 38,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 12,
+          "state_id_before": 4220,
+          "state_before": [
+            3,
+            2,
+            2,
+            38
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 4219,
+          "next_state": [
+            3,
+            2,
+            2,
+            37
+          ],
+          "reward": -0.1,
+          "remaining_steps": 37,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 13,
+          "state_id_before": 4219,
+          "state_before": [
+            3,
+            2,
+            2,
+            37
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 4422,
+          "next_state": [
+            3,
+            3,
+            2,
+            36
+          ],
+          "reward": -0.04,
+          "remaining_steps": 36,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 14,
+          "state_id_before": 4422,
+          "state_before": [
+            3,
+            3,
+            2,
+            36
+          ],
+          "training_visited": true,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 4217,
+          "next_state": [
+            3,
+            2,
+            2,
+            35
+          ],
+          "reward": -0.04,
+          "remaining_steps": 35,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 15,
+          "state_id_before": 4217,
+          "state_before": [
+            3,
+            2,
+            2,
+            35
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 4420,
+          "next_state": [
+            3,
+            3,
+            2,
+            34
+          ],
+          "reward": -0.04,
+          "remaining_steps": 34,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 16,
+          "state_id_before": 4420,
+          "state_before": [
+            3,
+            3,
+            2,
+            34
+          ],
+          "training_visited": true,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 3195,
+          "next_state": [
+            2,
+            3,
+            2,
+            33
+          ],
+          "reward": -0.04,
+          "remaining_steps": 33,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 17,
+          "state_id_before": 3195,
+          "state_before": [
+            2,
+            3,
+            2,
+            33
+          ],
+          "training_visited": true,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 1970,
+          "next_state": [
+            1,
+            3,
+            2,
+            32
+          ],
+          "reward": -0.04,
+          "remaining_steps": 32,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 18,
+          "state_id_before": 1970,
+          "state_before": [
+            1,
+            3,
+            2,
+            32
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 745,
+          "next_state": [
+            0,
+            3,
+            2,
+            31
+          ],
+          "reward": -0.04,
+          "remaining_steps": 31,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 19,
+          "state_id_before": 745,
+          "state_before": [
+            0,
+            3,
+            2,
+            31
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 744,
+          "next_state": [
+            0,
+            3,
+            2,
+            30
+          ],
+          "reward": -0.1,
+          "remaining_steps": 30,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 20,
+          "state_id_before": 744,
+          "state_before": [
+            0,
+            3,
+            2,
+            30
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1967,
+          "next_state": [
+            1,
+            3,
+            2,
+            29
+          ],
+          "reward": -0.04,
+          "remaining_steps": 29,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 21,
+          "state_id_before": 1967,
+          "state_before": [
+            1,
+            3,
+            2,
+            29
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 3190,
+          "next_state": [
+            2,
+            3,
+            2,
+            28
+          ],
+          "reward": -0.04,
+          "remaining_steps": 28,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 22,
+          "state_id_before": 3190,
+          "state_before": [
+            2,
+            3,
+            2,
+            28
+          ],
+          "training_visited": true,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 1965,
+          "next_state": [
+            1,
+            3,
+            2,
+            27
+          ],
+          "reward": -0.04,
+          "remaining_steps": 27,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 23,
+          "state_id_before": 1965,
+          "state_before": [
+            1,
+            3,
+            2,
+            27
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 2219,
+          "next_state": [
+            1,
+            4,
+            3,
+            26
+          ],
+          "reward": 1.96,
+          "remaining_steps": 26,
+          "event": "gem_c1",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 24,
+          "state_id_before": 2219,
+          "state_before": [
+            1,
+            4,
+            3,
+            26
+          ],
+          "training_visited": true,
+          "action": 3,
+          "action_name": "Left",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 2014,
+          "next_state": [
+            1,
+            3,
+            3,
+            25
+          ],
+          "reward": -0.04,
+          "remaining_steps": 25,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 25,
+          "state_id_before": 2014,
+          "state_before": [
+            1,
+            3,
+            3,
+            25
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 3237,
+          "next_state": [
+            2,
+            3,
+            3,
+            24
+          ],
+          "reward": -0.04,
+          "remaining_steps": 24,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 26,
+          "state_id_before": 3237,
+          "state_before": [
+            2,
+            3,
+            3,
+            24
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 4460,
+          "next_state": [
+            3,
+            3,
+            3,
+            23
+          ],
+          "reward": -0.04,
+          "remaining_steps": 23,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 27,
+          "state_id_before": 4460,
+          "state_before": [
+            3,
+            3,
+            3,
+            23
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 4663,
+          "next_state": [
+            3,
+            4,
+            3,
+            22
+          ],
+          "reward": -0.04,
+          "remaining_steps": 22,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 28,
+          "state_id_before": 4663,
+          "state_before": [
+            3,
+            4,
+            3,
+            22
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 4866,
+          "next_state": [
+            3,
+            5,
+            3,
+            21
+          ],
+          "reward": -0.04,
+          "remaining_steps": 21,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 29,
+          "state_id_before": 4866,
+          "state_before": [
+            3,
+            5,
+            3,
+            21
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6089,
+          "next_state": [
+            4,
+            5,
+            3,
+            20
+          ],
+          "reward": -0.04,
+          "remaining_steps": 20,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 30,
+          "state_id_before": 6089,
+          "state_before": [
+            4,
+            5,
+            3,
+            20
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 7312,
+          "next_state": [
+            5,
+            5,
+            3,
+            19
+          ],
+          "reward": 10.0,
+          "remaining_steps": 19,
+          "event": "goal",
+          "terminated": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "case_index": 10,
+      "case_kind": "robustness_degradation",
+      "method": "q_learning",
+      "seed": 202,
+      "condition": "var_dynamics",
+      "episode_idx": 22,
+      "initial_state": [
+        0,
+        0,
+        0,
+        50
+      ],
+      "start_state_visited": true,
+      "undiscounted_return": 10.06,
+      "paired_original_return": 11.4,
+      "length": 33,
+      "final_task_outcome": "goal_success",
+      "analysis_label": "stochastic_transition",
+      "replay_verified": true,
+      "root_cause_explanation": "Frozen q_learning (seed=202) experienced 11 stochastic slip(s) and 11 collision(s) under var_dynamics, ending in goal_success at step 33 with return 10.06 vs paired Original return 11.40 (len=16).",
+      "trace": [
+        {
+          "step_idx": 0,
+          "state_id_before": 50,
+          "state_before": [
+            0,
+            0,
+            0,
+            50
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1273,
+          "next_state": [
+            1,
+            0,
+            0,
+            49
+          ],
+          "reward": -0.04,
+          "remaining_steps": 49,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 1,
+          "state_id_before": 1273,
+          "state_before": [
+            1,
+            0,
+            0,
+            49
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 1272,
+          "next_state": [
+            1,
+            0,
+            0,
+            48
+          ],
+          "reward": -0.1,
+          "remaining_steps": 48,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 2,
+          "state_id_before": 1272,
+          "state_before": [
+            1,
+            0,
+            0,
+            48
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 2495,
+          "next_state": [
+            2,
+            0,
+            0,
+            47
+          ],
+          "reward": -0.04,
+          "remaining_steps": 47,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 3,
+          "state_id_before": 2495,
+          "state_before": [
+            2,
+            0,
+            0,
+            47
+          ],
+          "training_visited": true,
+          "action": 3,
+          "action_name": "Left",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 2494,
+          "next_state": [
+            2,
+            0,
+            0,
+            46
+          ],
+          "reward": -0.1,
+          "remaining_steps": 46,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 4,
+          "state_id_before": 2494,
+          "state_before": [
+            2,
+            0,
+            0,
+            46
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 3717,
+          "next_state": [
+            3,
+            0,
+            0,
+            45
+          ],
+          "reward": -0.04,
+          "remaining_steps": 45,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 5,
+          "state_id_before": 3717,
+          "state_before": [
+            3,
+            0,
+            0,
+            45
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 4940,
+          "next_state": [
+            4,
+            0,
+            0,
+            44
+          ],
+          "reward": -0.04,
+          "remaining_steps": 44,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 6,
+          "state_id_before": 4940,
+          "state_before": [
+            4,
+            0,
+            0,
+            44
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 5245,
+          "next_state": [
+            4,
+            1,
+            2,
+            43
+          ],
+          "reward": 1.96,
+          "remaining_steps": 43,
+          "event": "gem_c2",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 7,
+          "state_id_before": 5245,
+          "state_before": [
+            4,
+            1,
+            2,
+            43
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6468,
+          "next_state": [
+            5,
+            1,
+            2,
+            42
+          ],
+          "reward": -0.04,
+          "remaining_steps": 42,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 8,
+          "state_id_before": 6468,
+          "state_before": [
+            5,
+            1,
+            2,
+            42
+          ],
+          "training_visited": true,
+          "action": 0,
+          "action_name": "Up",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 5243,
+          "next_state": [
+            4,
+            1,
+            2,
+            41
+          ],
+          "reward": -0.04,
+          "remaining_steps": 41,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 9,
+          "state_id_before": 5243,
+          "state_before": [
+            4,
+            1,
+            2,
+            41
+          ],
+          "training_visited": true,
+          "action": 3,
+          "action_name": "Left",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 5038,
+          "next_state": [
+            4,
+            0,
+            2,
+            40
+          ],
+          "reward": -0.04,
+          "remaining_steps": 40,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 10,
+          "state_id_before": 5038,
+          "state_before": [
+            4,
+            0,
+            2,
+            40
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 5241,
+          "next_state": [
+            4,
+            1,
+            2,
+            39
+          ],
+          "reward": -0.04,
+          "remaining_steps": 39,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 11,
+          "state_id_before": 5241,
+          "state_before": [
+            4,
+            1,
+            2,
+            39
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 5444,
+          "next_state": [
+            4,
+            2,
+            2,
+            38
+          ],
+          "reward": -0.04,
+          "remaining_steps": 38,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 12,
+          "state_id_before": 5444,
+          "state_before": [
+            4,
+            2,
+            2,
+            38
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 5239,
+          "next_state": [
+            4,
+            1,
+            2,
+            37
+          ],
+          "reward": -0.04,
+          "remaining_steps": 37,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 13,
+          "state_id_before": 5239,
+          "state_before": [
+            4,
+            1,
+            2,
+            37
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6462,
+          "next_state": [
+            5,
+            1,
+            2,
+            36
+          ],
+          "reward": -0.04,
+          "remaining_steps": 36,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 14,
+          "state_id_before": 6462,
+          "state_before": [
+            5,
+            1,
+            2,
+            36
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6461,
+          "next_state": [
+            5,
+            1,
+            2,
+            35
+          ],
+          "reward": -0.1,
+          "remaining_steps": 35,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 15,
+          "state_id_before": 6461,
+          "state_before": [
+            5,
+            1,
+            2,
+            35
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 6664,
+          "next_state": [
+            5,
+            2,
+            2,
+            34
+          ],
+          "reward": -0.04,
+          "remaining_steps": 34,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 16,
+          "state_id_before": 6664,
+          "state_before": [
+            5,
+            2,
+            2,
+            34
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6663,
+          "next_state": [
+            5,
+            2,
+            2,
+            33
+          ],
+          "reward": -0.1,
+          "remaining_steps": 33,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 17,
+          "state_id_before": 6663,
+          "state_before": [
+            5,
+            2,
+            2,
+            33
+          ],
+          "training_visited": true,
+          "action": 3,
+          "action_name": "Left",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 6458,
+          "next_state": [
+            5,
+            1,
+            2,
+            32
+          ],
+          "reward": -0.04,
+          "remaining_steps": 32,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 18,
+          "state_id_before": 6458,
+          "state_before": [
+            5,
+            1,
+            2,
+            32
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 6661,
+          "next_state": [
+            5,
+            2,
+            2,
+            31
+          ],
+          "reward": -0.04,
+          "remaining_steps": 31,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 19,
+          "state_id_before": 6661,
+          "state_before": [
+            5,
+            2,
+            2,
+            31
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6660,
+          "next_state": [
+            5,
+            2,
+            2,
+            30
+          ],
+          "reward": -0.1,
+          "remaining_steps": 30,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 20,
+          "state_id_before": 6660,
+          "state_before": [
+            5,
+            2,
+            2,
+            30
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 6863,
+          "next_state": [
+            5,
+            3,
+            2,
+            29
+          ],
+          "reward": -0.04,
+          "remaining_steps": 29,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 21,
+          "state_id_before": 6863,
+          "state_before": [
+            5,
+            3,
+            2,
+            29
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 6862,
+          "next_state": [
+            5,
+            3,
+            2,
+            28
+          ],
+          "reward": -0.1,
+          "remaining_steps": 28,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 22,
+          "state_id_before": 6862,
+          "state_before": [
+            5,
+            3,
+            2,
+            28
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6861,
+          "next_state": [
+            5,
+            3,
+            2,
+            27
+          ],
+          "reward": -0.1,
+          "remaining_steps": 27,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 23,
+          "state_id_before": 6861,
+          "state_before": [
+            5,
+            3,
+            2,
+            27
+          ],
+          "training_visited": true,
+          "action": 3,
+          "action_name": "Left",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6860,
+          "next_state": [
+            5,
+            3,
+            2,
+            26
+          ],
+          "reward": -0.1,
+          "remaining_steps": 26,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 24,
+          "state_id_before": 6860,
+          "state_before": [
+            5,
+            3,
+            2,
+            26
+          ],
+          "training_visited": true,
+          "action": 3,
+          "action_name": "Left",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 6655,
+          "next_state": [
+            5,
+            2,
+            2,
+            25
+          ],
+          "reward": -0.04,
+          "remaining_steps": 25,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 25,
+          "state_id_before": 6655,
+          "state_before": [
+            5,
+            2,
+            2,
+            25
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 5430,
+          "next_state": [
+            4,
+            2,
+            2,
+            24
+          ],
+          "reward": -0.04,
+          "remaining_steps": 24,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 26,
+          "state_id_before": 5430,
+          "state_before": [
+            4,
+            2,
+            2,
+            24
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 5429,
+          "next_state": [
+            4,
+            2,
+            2,
+            23
+          ],
+          "reward": -0.1,
+          "remaining_steps": 23,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 27,
+          "state_id_before": 5429,
+          "state_before": [
+            4,
+            2,
+            2,
+            23
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6652,
+          "next_state": [
+            5,
+            2,
+            2,
+            22
+          ],
+          "reward": -0.04,
+          "remaining_steps": 22,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 28,
+          "state_id_before": 6652,
+          "state_before": [
+            5,
+            2,
+            2,
+            22
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 6855,
+          "next_state": [
+            5,
+            3,
+            2,
+            21
+          ],
+          "reward": -0.04,
+          "remaining_steps": 21,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 29,
+          "state_id_before": 6855,
+          "state_before": [
+            5,
+            3,
+            2,
+            21
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 7058,
+          "next_state": [
+            5,
+            4,
+            2,
+            20
+          ],
+          "reward": -0.04,
+          "remaining_steps": 20,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 30,
+          "state_id_before": 7058,
+          "state_before": [
+            5,
+            4,
+            2,
+            20
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 7057,
+          "next_state": [
+            5,
+            4,
+            2,
+            19
+          ],
+          "reward": -0.1,
+          "remaining_steps": 19,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 31,
+          "state_id_before": 7057,
+          "state_before": [
+            5,
+            4,
+            2,
+            19
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 7056,
+          "next_state": [
+            5,
+            4,
+            2,
+            18
+          ],
+          "reward": -0.1,
+          "remaining_steps": 18,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 32,
+          "state_id_before": 7056,
+          "state_before": [
+            5,
+            4,
+            2,
+            18
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 7259,
+          "next_state": [
+            5,
+            5,
+            2,
+            17
+          ],
+          "reward": 10.0,
+          "remaining_steps": 17,
+          "event": "goal",
+          "terminated": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "case_index": 11,
+      "case_kind": "robustness_degradation",
+      "method": "reinforce",
+      "seed": 42,
+      "condition": "var_dynamics",
+      "episode_idx": 4,
+      "initial_state": [
+        0,
+        0,
+        0,
+        50
+      ],
+      "start_state_visited": true,
+      "undiscounted_return": 8.58,
+      "paired_original_return": 11.64,
+      "length": 23,
+      "final_task_outcome": "goal_success",
+      "analysis_label": "stochastic_transition",
+      "replay_verified": true,
+      "root_cause_explanation": "Frozen reinforce (seed=42) experienced 5 stochastic slip(s) and 9 collision(s) under var_dynamics, ending in goal_success at step 23 with return 8.58 vs paired Original return 11.64 (len=10).",
+      "trace": [
+        {
+          "step_idx": 0,
+          "state_id_before": 50,
+          "state_before": [
+            0,
+            0,
+            0,
+            50
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 49,
+          "next_state": [
+            0,
+            0,
+            0,
+            49
+          ],
+          "reward": -0.1,
+          "remaining_steps": 49,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 1,
+          "state_id_before": 49,
+          "state_before": [
+            0,
+            0,
+            0,
+            49
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 252,
+          "next_state": [
+            0,
+            1,
+            0,
+            48
+          ],
+          "reward": -0.04,
+          "remaining_steps": 48,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 2,
+          "state_id_before": 252,
+          "state_before": [
+            0,
+            1,
+            0,
+            48
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1475,
+          "next_state": [
+            1,
+            1,
+            0,
+            47
+          ],
+          "reward": -0.04,
+          "remaining_steps": 47,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 3,
+          "state_id_before": 1475,
+          "state_before": [
+            1,
+            1,
+            0,
+            47
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1474,
+          "next_state": [
+            1,
+            1,
+            0,
+            46
+          ],
+          "reward": -0.1,
+          "remaining_steps": 46,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 4,
+          "state_id_before": 1474,
+          "state_before": [
+            1,
+            1,
+            0,
+            46
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1473,
+          "next_state": [
+            1,
+            1,
+            0,
+            45
+          ],
+          "reward": -0.1,
+          "remaining_steps": 45,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 5,
+          "state_id_before": 1473,
+          "state_before": [
+            1,
+            1,
+            0,
+            45
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1472,
+          "next_state": [
+            1,
+            1,
+            0,
+            44
+          ],
+          "reward": -0.1,
+          "remaining_steps": 44,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 6,
+          "state_id_before": 1472,
+          "state_before": [
+            1,
+            1,
+            0,
+            44
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1471,
+          "next_state": [
+            1,
+            1,
+            0,
+            43
+          ],
+          "reward": -0.1,
+          "remaining_steps": 43,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 7,
+          "state_id_before": 1471,
+          "state_before": [
+            1,
+            1,
+            0,
+            43
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1470,
+          "next_state": [
+            1,
+            1,
+            0,
+            42
+          ],
+          "reward": -0.1,
+          "remaining_steps": 42,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 8,
+          "state_id_before": 1470,
+          "state_before": [
+            1,
+            1,
+            0,
+            42
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1469,
+          "next_state": [
+            1,
+            1,
+            0,
+            41
+          ],
+          "reward": -0.1,
+          "remaining_steps": 41,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 9,
+          "state_id_before": 1469,
+          "state_before": [
+            1,
+            1,
+            0,
+            41
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1468,
+          "next_state": [
+            1,
+            1,
+            0,
+            40
+          ],
+          "reward": -0.1,
+          "remaining_steps": 40,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 10,
+          "state_id_before": 1468,
+          "state_before": [
+            1,
+            1,
+            0,
+            40
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 1467,
+          "next_state": [
+            1,
+            1,
+            0,
+            39
+          ],
+          "reward": -0.1,
+          "remaining_steps": 39,
+          "event": "collision",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 11,
+          "state_id_before": 1467,
+          "state_before": [
+            1,
+            1,
+            0,
+            39
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 3,
+          "actual_dir_name": "Left",
+          "next_state_id": 1262,
+          "next_state": [
+            1,
+            0,
+            0,
+            38
+          ],
+          "reward": -0.04,
+          "remaining_steps": 38,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 12,
+          "state_id_before": 1262,
+          "state_before": [
+            1,
+            0,
+            0,
+            38
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 2485,
+          "next_state": [
+            2,
+            0,
+            0,
+            37
+          ],
+          "reward": -0.04,
+          "remaining_steps": 37,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 13,
+          "state_id_before": 2485,
+          "state_before": [
+            2,
+            0,
+            0,
+            37
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 3708,
+          "next_state": [
+            3,
+            0,
+            0,
+            36
+          ],
+          "reward": -0.04,
+          "remaining_steps": 36,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 14,
+          "state_id_before": 3708,
+          "state_before": [
+            3,
+            0,
+            0,
+            36
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 4931,
+          "next_state": [
+            4,
+            0,
+            0,
+            35
+          ],
+          "reward": -0.04,
+          "remaining_steps": 35,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 15,
+          "state_id_before": 4931,
+          "state_before": [
+            4,
+            0,
+            0,
+            35
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 0,
+          "actual_dir_name": "Up",
+          "next_state_id": 3706,
+          "next_state": [
+            3,
+            0,
+            0,
+            34
+          ],
+          "reward": -0.04,
+          "remaining_steps": 34,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 16,
+          "state_id_before": 3706,
+          "state_before": [
+            3,
+            0,
+            0,
+            34
+          ],
+          "training_visited": true,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 4929,
+          "next_state": [
+            4,
+            0,
+            0,
+            33
+          ],
+          "reward": -0.04,
+          "remaining_steps": 33,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 17,
+          "state_id_before": 4929,
+          "state_before": [
+            4,
+            0,
+            0,
+            33
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 6152,
+          "next_state": [
+            5,
+            0,
+            0,
+            32
+          ],
+          "reward": -0.04,
+          "remaining_steps": 32,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 18,
+          "state_id_before": 6152,
+          "state_before": [
+            5,
+            0,
+            0,
+            32
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 6355,
+          "next_state": [
+            5,
+            1,
+            0,
+            31
+          ],
+          "reward": -0.04,
+          "remaining_steps": 31,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 19,
+          "state_id_before": 6355,
+          "state_before": [
+            5,
+            1,
+            0,
+            31
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 6558,
+          "next_state": [
+            5,
+            2,
+            0,
+            30
+          ],
+          "reward": -0.04,
+          "remaining_steps": 30,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 20,
+          "state_id_before": 6558,
+          "state_before": [
+            5,
+            2,
+            0,
+            30
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 6761,
+          "next_state": [
+            5,
+            3,
+            0,
+            29
+          ],
+          "reward": -0.04,
+          "remaining_steps": 29,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 21,
+          "state_id_before": 6761,
+          "state_before": [
+            5,
+            3,
+            0,
+            29
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 6964,
+          "next_state": [
+            5,
+            4,
+            0,
+            28
+          ],
+          "reward": -0.04,
+          "remaining_steps": 28,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 22,
+          "state_id_before": 6964,
+          "state_before": [
+            5,
+            4,
+            0,
+            28
+          ],
+          "training_visited": true,
+          "action": 1,
+          "action_name": "Right",
+          "actual_dir": 1,
+          "actual_dir_name": "Right",
+          "next_state_id": 7167,
+          "next_state": [
+            5,
+            5,
+            0,
+            27
+          ],
+          "reward": 10.0,
+          "remaining_steps": 27,
+          "event": "goal",
+          "terminated": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "case_index": 12,
+      "case_kind": "robustness_degradation",
+      "method": "reinforce",
+      "seed": 42,
+      "condition": "var_start",
+      "episode_idx": 1,
+      "initial_state": [
+        2,
+        5,
+        0,
+        50
+      ],
+      "start_state_visited": false,
+      "undiscounted_return": 9.92,
+      "paired_original_return": 11.64,
+      "length": 3,
+      "final_task_outcome": "goal_success",
+      "analysis_label": "unseen_state_generalization",
+      "replay_verified": true,
+      "root_cause_explanation": "Frozen reinforce (seed=42) started at (2, 5) (start_visited=False) and encountered 3/3 training-unseen states. It incurred 0 wall/OOB collision(s) and finished with goal_success in 3 steps (return=9.92, paired Original=11.64).",
+      "trace": [
+        {
+          "step_idx": 0,
+          "state_id_before": 3518,
+          "state_before": [
+            2,
+            5,
+            0,
+            50
+          ],
+          "training_visited": false,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 4741,
+          "next_state": [
+            3,
+            5,
+            0,
+            49
+          ],
+          "reward": -0.04,
+          "remaining_steps": 49,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 1,
+          "state_id_before": 4741,
+          "state_before": [
+            3,
+            5,
+            0,
+            49
+          ],
+          "training_visited": false,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 5964,
+          "next_state": [
+            4,
+            5,
+            0,
+            48
+          ],
+          "reward": -0.04,
+          "remaining_steps": 48,
+          "event": "step",
+          "terminated": false,
+          "truncated": false
+        },
+        {
+          "step_idx": 2,
+          "state_id_before": 5964,
+          "state_before": [
+            4,
+            5,
+            0,
+            48
+          ],
+          "training_visited": false,
+          "action": 2,
+          "action_name": "Down",
+          "actual_dir": 2,
+          "actual_dir_name": "Down",
+          "next_state_id": 7187,
+          "next_state": [
+            5,
+            5,
+            0,
+            47
+          ],
+          "reward": 10.0,
+          "remaining_steps": 47,
+          "event": "goal",
+          "terminated": true,
+          "truncated": false
+        }
+      ]
+    }
+  ],
+  "supplementary_cases_summary": []
+}

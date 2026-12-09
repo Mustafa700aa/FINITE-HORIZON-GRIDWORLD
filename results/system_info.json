@@ -1,0 +1,15 @@
+{
+  "timestamp_utc": "2026-12-09T20:06:48.493876+00:00",
+  "quick_mode": false,
+  "config_path": "configs\\experiment_config.json",
+  "config_sha256": "a6e506c61edc64fae96671adc9b7ccd6e66a87795eb606ae093843cf10da5ffe",
+  "os": "Windows-11-10.0.22621-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 94 Stepping 3, GenuineIntel",
+  "cpu_count": 4,
+  "python_version": "3.12.10",
+  "numpy_version": "2.5.1",
+  "pandas_version": "3.0.3",
+  "scipy_version": "1.18.0",
+  "torch_version": "2.13.0+cpu"
+}
