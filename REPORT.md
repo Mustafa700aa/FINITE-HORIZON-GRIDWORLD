@@ -2,7 +2,7 @@
 
 **Course:** AIE322 Advanced Machine Learning (Alamein International University, Faculty of Computer Science & Engineering)  
 **Repository Configuration:** `configs/experiment_config.json` (SHA-256: `a6e506c61edc64fae96671adc9b7ccd6e66a87795eb606ae093843cf10da5ffe`)  
-**Verification Status:** All 22 unit/smoke tests passed; 15/15 SHA-256 policy-freeze checks verified across 6,000 held-out test episodes; 12/12 primary failure and robustness-degradation traces replay-verified.
+**Verification Status:** All **26/26** unit, GUI, and end-to-end smoke tests passed (archived in `results/test_results.txt`); 15/15 SHA-256 policy-freeze checks verified across 6,000 held-out test episodes; 12/12 primary failure and robustness-degradation traces replay-verified.
 
 ---
 

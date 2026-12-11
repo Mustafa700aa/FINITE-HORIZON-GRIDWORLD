@@ -19,6 +19,7 @@ ADL_Project/
 │   ├── env/
 │   │   ├── __init__.py
 │   │   ├── gridworld.py             # Resolved config, shared transition kernel, state encoding, 18-D features
+│   │   ├── gui.py                   # Interactive Tkinter GUI for policy inspection & manual play
 │   │   └── visualizer.py            # Grid map, policy/value heatmaps, failure overlays, trajectory GIF
 │   ├── agents/
 │   │   ├── __init__.py
@@ -39,9 +40,10 @@ ADL_Project/
 ├── tests/
 │   ├── __init__.py
 │   ├── reference_impl.py            # Independent oracle implementation (zero src/ imports)
-│   ├── test_gridworld.py            # Map, BFS reachability, kernel parity, chi-square stochastic tests
-│   ├── test_interface.py            # 7,344 bijection, 18-D features, variant isolation, RNG streams
 │   ├── test_agents_freeze.py        # DP/MC parity, zero-bootstrap TD, PG init reproducibility, freeze hashes
+│   ├── test_gridworld.py            # Map, BFS reachability, kernel parity, chi-square stochastic tests
+│   ├── test_gui.py                  # Interactive GUI controller, replay parity, manual mode, Tk lifecycle
+│   ├── test_interface.py            # 7,344 bijection, 18-D features, variant isolation, RNG streams
 │   └── test_stats_pipeline.py       # t-CI, hierarchical bootstrap pairing, and --quick smoke test
 ├── checkpoints/                     # 15 trained checkpoints (3 methods x 5 seeds)
 ├── results/                         # Archived CSV/JSON logs, freeze hashes, bootstrap CIs, failure traces
@@ -93,6 +95,19 @@ python -m src.experiments.ablations --config configs/experiment_config.json
 python -m src.experiments.plot_results --config configs/experiment_config.json
 ```
 
+### Interactive GUI Inspector & Manual Play
+
+Launch the Tkinter desktop GUI (uses standard-library `tkinter`, zero extra packages needed):
+
+```powershell
+python -m src.env.gui
+```
+
+The GUI supports:
+- **Agents & Modes:** Switch between frozen **DP**, **Q-Learning**, **REINFORCE** (across seeds `[42, 101, 202, 303, 404]`), or **Manual Play** (arrow keys, `WASD`, or direction buttons).
+- **Environment Variants & Presets:** Switch across `original`, `var_start`, `var_dynamics`, `var_reward`, click any valid cell to set a custom start, or replay verified cases directly from `results/failures.json`.
+- **Overlays & Live Diagnostics:** Toggle Value Heatmaps and Greedy Policy Arrows for the active `(mask, remaining_t)`, inspect per-action Q-values / softmax probabilities, verify SHA-256 freeze status, and view the live step log. Pressing **Reset** always returns to the active scenario start and clears any clicked custom start.
+
 ### Quick Smoke Mode
 
 Every pipeline script supports `--quick`, which uses tiny budgets and writes outputs exclusively to `results_quick/` without touching `results/`, `checkpoints/`, or `figures/`:
@@ -108,6 +123,6 @@ python -m src.experiments.plot_results --config configs/experiment_config.json -
 
 ## Key Verified Outputs
 
-- **Test suite:** `python -m pytest tests/ -v` — 22 tests covering BFS reachability, 20,800-state oracle parity, 10,000-sample stochastic chi-square validation, DP Monte Carlo parity, REINFORCE bitwise init reproducibility, SHA-256 freeze immutability, hierarchical bootstrap pairing, and end-to-end smoke execution.
+- **Test suite:** `python -m pytest tests/ -v` — **26/26 tests passed** covering BFS reachability, 20,800-state oracle parity, 10,000-sample stochastic chi-square validation, DP Monte Carlo parity, REINFORCE bitwise init reproducibility, SHA-256 freeze immutability, hierarchical bootstrap pairing, GUI replay parity, and end-to-end smoke execution. The latest verified run is archived in `results/test_results.txt`.
 - **Freeze verification:** `results/freeze_verification.json` confirms `all_verified: true` across all 15 agents and 6,000 evaluation episodes.
 - **Report:** See `REPORT.md` for all tables, uncertainty summaries, figures, ablations, and failure traces.

@@ -1,0 +1,35 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.0.3, pluggy-1.6.0 -- C:\Users\ZBook G3\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\ZBook G3\OneDrive\Desktop\Gridworld_RL
+plugins: anyio-4.13.0, langsmith-0.16.9, platformdirs-4.14.9
+collecting ... collected 26 items
+
+tests/test_agents_freeze.py::test_dp_exactness_reference_and_rollout_parity PASSED [  3%]
+tests/test_agents_freeze.py::test_dp_exact_var_dynamics_eval_matches_monte_carlo PASSED [  7%]
+tests/test_agents_freeze.py::test_q_learning_zero_bootstrap_and_freeze PASSED [ 11%]
+tests/test_agents_freeze.py::test_reinforce_init_reproducibility_update_and_freeze PASSED [ 15%]
+tests/test_gridworld.py::test_map_disjointness_and_counts PASSED         [ 19%]
+tests/test_gridworld.py::test_bfs_connectivity_and_route_lengths PASSED  [ 23%]
+tests/test_gridworld.py::test_wall_and_oob_collision PASSED              [ 26%]
+tests/test_gridworld.py::test_hazard_and_goal_termination PASSED         [ 30%]
+tests/test_gridworld.py::test_gem_bitmask_no_duplicate_and_var_reward PASSED [ 34%]
+tests/test_gridworld.py::test_truncation_and_terminal_priority_at_horizon_one PASSED [ 38%]
+tests/test_gridworld.py::test_probability_validation_and_kernel_no_redistribution PASSED [ 42%]
+tests/test_gridworld.py::test_step_and_model_parity_across_all_original_states PASSED [ 46%]
+tests/test_gridworld.py::test_empirical_stochastic_sampling_chi_square PASSED [ 50%]
+tests/test_gui.py::test_gui_controller_all_agents_and_freeze_integrity PASSED [ 53%]
+tests/test_gui.py::test_gui_controller_failure_presets_match_archived_traces PASSED [ 57%]
+tests/test_gui.py::test_gui_controller_manual_mode_and_custom_start PASSED [ 61%]
+tests/test_gui.py::test_gui_tk_app_smoke_lifecycle PASSED                [ 65%]
+tests/test_interface.py::test_encode_decode_bijection_all_7344_ids PASSED [ 69%]
+tests/test_interface.py::test_feature_vector_shape_dtype_and_semantics PASSED [ 73%]
+tests/test_interface.py::test_variant_interface_compatibility_and_no_leakage PASSED [ 76%]
+tests/test_interface.py::test_invalid_horizon_and_missing_rng_rejected PASSED [ 80%]
+tests/test_interface.py::test_rng_reproducibility_and_pg_stream_independence PASSED [ 84%]
+tests/test_stats_pipeline.py::test_across_seed_t_ci_hand_computed_and_zero_variance PASSED [ 88%]
+tests/test_stats_pipeline.py::test_paired_episode_bootstrap_and_hierarchical_independence PASSED [ 92%]
+tests/test_stats_pipeline.py::test_hierarchical_bootstrap_independent_method_seeds PASSED [ 96%]
+tests/test_stats_pipeline.py::test_quick_end_to_end_smoke_pipeline PASSED [100%]
+
+======================== 26 passed in 99.99s (0:01:39) ========================
